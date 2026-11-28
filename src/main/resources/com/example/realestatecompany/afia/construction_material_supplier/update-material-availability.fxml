@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.realestatecompany.afia.controller.UpdateMaterialAvailabilityController">
+   <children>
+      <ComboBox fx:id="materialComboBox" layoutX="97.0" layoutY="86.0" onAction="#materialComboBoxOnAction" prefWidth="150.0" promptText="materialComboBox" />
+      <Label fx:id="currentAvailabilityLabel" layoutX="54.0" layoutY="137.0" prefHeight="34.0" prefWidth="276.0" text="Current Availability:" />
+      <Label layoutX="42.0" layoutY="187.0" prefHeight="26.0" prefWidth="150.0" text="New Available Quantity" />
+      <TextField fx:id="newAvailableQuantityTextField" layoutX="218.0" layoutY="187.0" />
+      <Button layoutX="107.0" layoutY="260.0" mnemonicParsing="false" onAction="#updateAvailabilityButtonOnAction" prefHeight="26.0" prefWidth="170.0" text="Update Availability" />
+   </children>
+</AnchorPane>

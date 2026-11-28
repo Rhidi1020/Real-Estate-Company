@@ -46,6 +46,17 @@ public class Material implements Serializable {
     public void setAvailableQuantity(double availableQuantity) {
         this.availableQuantity = availableQuantity;
     }
+    public boolean updateUnitPrice(double newUnitPrice) {
+        if (newUnitPrice <= 0) {
+            return false;
+        }
 
+        this.unitPrice = newUnitPrice;
+        return true;
+    }
+
+    public void updateAvailability(double availableQuantity) {
+        this.availableQuantity = availableQuantity;
+    }
 
 }
