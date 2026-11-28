@@ -154,7 +154,6 @@ public class DefineMilestoneController {
             targetDatePicker.setValue(null);
 
         } catch (Exception e) {
-            e.printStackTrace();
             alert.setContentText(
                     "Something went wrong while saving the milestone."
             );

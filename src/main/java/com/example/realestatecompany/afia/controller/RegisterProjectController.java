@@ -166,7 +166,6 @@ public class RegisterProjectController
             plannedCompletionDatePicker.setValue(null);
 
         } catch (Exception e) {
-            e.printStackTrace();
             alert.setContentText("Something went wrong while saving the project.");
             alert.showAndWait();
         }

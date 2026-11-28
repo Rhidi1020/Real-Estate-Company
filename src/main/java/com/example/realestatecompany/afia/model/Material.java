@@ -20,11 +20,24 @@ public class Material implements Serializable {
         this.availableQuantity = availableQuantity;
     }
 
-    public String getMaterialId() { return materialId; }
-    public String getName() { return name; }
-    public String getCategory() { return category; }
-    public double getUnitPrice() { return unitPrice; }
-    public double getAvailableQuantity() { return availableQuantity; }
+    public String getMaterialId() {
+        return materialId;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public String getCategory() {
+        return category;
+    }
+
+    public double getUnitPrice() {
+        return unitPrice;
+    }
+    public double getAvailableQuantity() {
+        return availableQuantity;
+    }
 
     public void setUnitPrice(double unitPrice) {
         this.unitPrice = unitPrice;
@@ -33,4 +46,6 @@ public class Material implements Serializable {
     public void setAvailableQuantity(double availableQuantity) {
         this.availableQuantity = availableQuantity;
     }
+
+
 }

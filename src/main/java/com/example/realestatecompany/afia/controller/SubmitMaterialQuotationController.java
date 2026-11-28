@@ -39,7 +39,6 @@ public class SubmitMaterialQuotationController {
         projectList = new ArrayList<Project>();
         materialList = new ArrayList<Material>();
 
-        // Load Projects
         File f = new File("Project.bin");
 
         if (f.exists()) {
@@ -61,7 +60,6 @@ public class SubmitMaterialQuotationController {
             }
         }
 
-        // Load Materials
         f = new File("Material.bin");
 
         if (f.exists()) {
@@ -83,7 +81,6 @@ public class SubmitMaterialQuotationController {
             }
         }
 
-        // Load Material Requests
         f = new File("MaterialRequest.bin");
 
         if (f.exists()) {
@@ -133,7 +130,6 @@ public class SubmitMaterialQuotationController {
     @FXML
     public void submitQuotationButtonOnAction(ActionEvent actionEvent) {
 
-        // Validate Required Fields
         if (materialRequestComboBox.getValue() == null ||
                 quotedPriceTextField.getText().trim().isEmpty() ||
                 deliveryDatePicker.getValue() == null) {
@@ -144,7 +140,6 @@ public class SubmitMaterialQuotationController {
             return;
         }
 
-        // Validate Quoted Price
         double quotedPrice;
 
         try {
@@ -174,7 +169,6 @@ public class SubmitMaterialQuotationController {
             return;
         }
 
-        // Find Selected Material Request
         MaterialRequest selectedRequest = null;
         String selectedText = materialRequestComboBox.getValue();
 
@@ -215,7 +209,6 @@ public class SubmitMaterialQuotationController {
             return;
         }
 
-        // Load Existing Quotations
         ArrayList<Quotation> quotationList = new ArrayList<Quotation>();
 
         File f = new File("Quotation.bin");
@@ -240,10 +233,8 @@ public class SubmitMaterialQuotationController {
             }
         }
 
-        // Generate Quotation ID
         String quotationId = "QUO-" + (quotationList.size() + 1);
 
-        // Create Quotation
         Quotation newQuotation = new Quotation(
                 quotationId,
                 selectedRequest.getRequestId(),
@@ -251,7 +242,6 @@ public class SubmitMaterialQuotationController {
                 deliveryDate
         );
 
-        // Save Quotation
         try {
             FileOutputStream fos;
             ObjectOutputStream oos;
@@ -273,7 +263,6 @@ public class SubmitMaterialQuotationController {
             a.setContentText("Quotation submitted successfully. Quotation ID: " + quotationId);
             a.showAndWait();
 
-            // Clear Fields
             materialRequestComboBox.setValue(null);
             quotedPriceTextField.clear();
             deliveryDatePicker.setValue(null);

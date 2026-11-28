@@ -64,7 +64,6 @@ public class CreateMaterialRequirementRequestController {
             }
         }
 
-        // Load Materials
         f = new File("Material.bin");
 
         if (f.exists()) {
@@ -87,14 +86,12 @@ public class CreateMaterialRequirementRequestController {
             }
         }
 
-        // Load Priority Options
         priorityComboBox.getItems().addAll("Normal", "High", "Urgent");
     }
 
     @FXML
     public void submitRequestButtonOnAction(ActionEvent actionEvent) {
 
-        // Validation
         if (projectComboBox.getValue() == null ||
                 materialComboBox.getValue() == null ||
                 quantityTextField.getText().isEmpty() ||
@@ -135,7 +132,6 @@ public class CreateMaterialRequirementRequestController {
             return;
         }
 
-        // Find Selected Project
         Project selectedProject = null;
         String selectedProjectText = projectComboBox.getValue();
 
@@ -146,7 +142,6 @@ public class CreateMaterialRequirementRequestController {
             }
         }
 
-        // Find Selected Material
         Material selectedMaterial = null;
         String selectedMaterialText = materialComboBox.getValue();
 
@@ -164,7 +159,6 @@ public class CreateMaterialRequirementRequestController {
             return;
         }
 
-        // Load Existing Material Requests
         ArrayList<MaterialRequest> requestList = new ArrayList<MaterialRequest>();
 
         File f = new File("MaterialRequest.bin");
@@ -189,10 +183,8 @@ public class CreateMaterialRequirementRequestController {
             }
         }
 
-        // Generate Request ID
         String requestId = "MR-" + (requestList.size() + 1);
 
-        // Create Material Request
         MaterialRequest newRequest = new MaterialRequest(
                 requestId,
                 selectedProject.getProjectId(),
@@ -204,7 +196,6 @@ public class CreateMaterialRequirementRequestController {
                 "Pending"
         );
 
-        // Save Material Request
         try {
             FileOutputStream fos;
             ObjectOutputStream oos;
@@ -224,7 +215,6 @@ public class CreateMaterialRequirementRequestController {
             a.setContentText("Material requirement request submitted successfully.");
             a.showAndWait();
 
-            // Clear Fields
             projectComboBox.setValue(null);
             materialComboBox.setValue(null);
             quantityTextField.clear();

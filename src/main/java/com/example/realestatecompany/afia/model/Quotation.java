@@ -19,8 +19,18 @@ public class Quotation implements Serializable {
         this.deliveryDate = deliveryDate;
     }
 
-    public String getQuotationId() { return quotationId; }
-    public String getRequestId() { return requestId; }
-    public double getQuotedPrice() { return quotedPrice; }
-    public LocalDate getDeliveryDate() { return deliveryDate; }
+    public String getQuotationId() {
+        return quotationId; }
+
+    public String getRequestId() {
+        return requestId;
+    }
+
+    public double getQuotedPrice() {
+        return quotedPrice;
+    }
+
+    public LocalDate getDeliveryDate() {
+        return deliveryDate;
+    }
 }

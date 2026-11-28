@@ -33,12 +33,10 @@ public class AddMaterialController {
 
         materialList = new ArrayList<Material>();
 
-        // Populate Category ComboBox
         categoryComboBox.getItems().addAll(
                 "Cement", "Steel", "Brick", "Sand", "Aggregate", "Other"
         );
 
-        // Load Existing Materials
         File f = new File("Material.bin");
 
         if (f.exists()) {
@@ -64,7 +62,6 @@ public class AddMaterialController {
     @FXML
     public void addMaterialButtonOnAction(ActionEvent actionEvent) {
 
-        // Validate Required Fields
         if (materialNameTextField.getText().trim().isEmpty() ||
                 categoryComboBox.getValue() == null ||
                 unitPriceTextField.getText().trim().isEmpty() ||
@@ -76,7 +73,6 @@ public class AddMaterialController {
             return;
         }
 
-        // Validate Numeric Values
         double unitPrice;
         double availableQuantity;
 
@@ -98,10 +94,8 @@ public class AddMaterialController {
             return;
         }
 
-        // Generate Material ID
         String materialId = "MAT-" + (materialList.size() + 1);
 
-        // Create Material
         Material newMaterial = new Material(
                 materialId,
                 materialNameTextField.getText().trim(),
@@ -110,7 +104,6 @@ public class AddMaterialController {
                 availableQuantity
         );
 
-        // Save Material
         File f = new File("Material.bin");
 
         try {
@@ -134,7 +127,6 @@ public class AddMaterialController {
             a.setContentText("Material added successfully. Material ID: " + materialId);
             a.showAndWait();
 
-            // Clear Fields
             materialNameTextField.clear();
             categoryComboBox.setValue(null);
             unitPriceTextField.clear();
