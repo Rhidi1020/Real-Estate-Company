@@ -6,7 +6,7 @@ import javafx.scene.control.TextField;
 
 public class ComplaintPriorityController {
     @javafx.fxml.FXML
-    private ComboBox newPriorityComboBox;
+    private ComboBox<String> newPriorityComboBox;
     @javafx.fxml.FXML
     private TextArea complaintDetailsTextArea;
     @javafx.fxml.FXML

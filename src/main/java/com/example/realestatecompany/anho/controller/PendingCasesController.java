@@ -1,31 +1,35 @@
 package com.example.realestatecompany.anho.controller;
 
+import com.example.realestatecompany.anho.model.PendingCaseViewer;
+import com.example.realestatecompany.anho.model.SupportCase;
 import javafx.scene.control.ComboBox;
 import javafx.scene.control.TableColumn;
 import javafx.scene.control.TableView;
 import javafx.scene.control.TextField;
 
+import java.time.LocalDate;
+
 public class PendingCasesController {
     @javafx.fxml.FXML
-    private TableColumn clientIdColumn;
+    private TableColumn<SupportCase, Integer> clientIdColumn;
     @javafx.fxml.FXML
-    private TableColumn priorityColumn;
+    private TableColumn<SupportCase, String> priorityColumn;
     @javafx.fxml.FXML
-    private TableColumn caseIdColumn;
+    private TableColumn<SupportCase, Integer> caseIdColumn;
     @javafx.fxml.FXML
-    private ComboBox filterStatusComboBox;
+    private ComboBox<String> filterStatusComboBox;
     @javafx.fxml.FXML
     private TextField searchKeywordField;
     @javafx.fxml.FXML
-    private TableColumn openedDateColumn;
+    private TableColumn<SupportCase, LocalDate> openedDateColumn;
     @javafx.fxml.FXML
-    private TableColumn statusColumn;
+    private TableColumn<SupportCase, String> statusColumn;
     @javafx.fxml.FXML
-    private TableView pendingCasesTableView;
+    private TableView<SupportCase> pendingCasesTableView;
     @javafx.fxml.FXML
-    private TableColumn categoryColumn;
+    private TableColumn<SupportCase, String> categoryColumn;
     @javafx.fxml.FXML
-    private TableColumn complaintIdColumn;
+    private TableColumn<SupportCase, Integer> complaintIdColumn;
 
     @javafx.fxml.FXML
     public void searchPendingCasesButton() {

@@ -15,7 +15,7 @@ public class ComplaintEscalationController {
     @javafx.fxml.FXML
     private DatePicker escalationDatePicker;
     @javafx.fxml.FXML
-    private ComboBox departmentComboBox;
+    private ComboBox<String> departmentComboBox;
 
     @javafx.fxml.FXML
     public void clearButton() {

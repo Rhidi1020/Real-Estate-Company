@@ -1,26 +1,28 @@
 package com.example.realestatecompany.anho.controller;
 
+import com.example.realestatecompany.anho.model.Property;
+import com.example.realestatecompany.anho.model.PropertyComparison;
 import javafx.scene.control.TableColumn;
 import javafx.scene.control.TableView;
 import javafx.scene.control.TextField;
 
 public class PropertyComparisonController {
     @javafx.fxml.FXML
-    private TableColumn propertyTypeColumn;
+    private TableColumn<PropertyComparison, String> propertyTypeColumn;
     @javafx.fxml.FXML
-    private TableColumn locationColumn;
+    private TableColumn<PropertyComparison, String> locationColumn;
     @javafx.fxml.FXML
-    private TableColumn statusColumn;
+    private TableColumn<PropertyComparison, String> statusColumn;
     @javafx.fxml.FXML
-    private TableColumn areaColumn;
+    private TableColumn<PropertyComparison, Double> areaColumn;
     @javafx.fxml.FXML
-    private TableView comparisonTableView;
+    private TableView<PropertyComparison> comparisonTableView;
     @javafx.fxml.FXML
     private TextField propertyIdField;
     @javafx.fxml.FXML
-    private TableColumn priceColumn;
+    private TableColumn<PropertyComparison, Double> priceColumn;
     @javafx.fxml.FXML
-    private TableColumn propertyIdColumn;
+    private TableColumn<PropertyComparison, Integer> propertyIdColumn;
 
     @javafx.fxml.FXML
     public void removePropertyButton() {

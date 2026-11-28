@@ -5,7 +5,7 @@ import javafx.scene.control.TextField;
 
 public class PurchaseInquiryController {
     @javafx.fxml.FXML
-    private ComboBox paymentReferenceComboBox;
+    private ComboBox<String> paymentReferenceComboBox;
     @javafx.fxml.FXML
     private TextField inquiryField;
     @javafx.fxml.FXML

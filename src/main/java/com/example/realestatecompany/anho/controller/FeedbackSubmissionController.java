@@ -6,7 +6,7 @@ import javafx.scene.control.TextField;
 
 public class FeedbackSubmissionController {
     @javafx.fxml.FXML
-    private ComboBox categoryComboBox;
+    private ComboBox<String> categoryComboBox;
     @javafx.fxml.FXML
     private TextField feedbackIdField;
     @javafx.fxml.FXML

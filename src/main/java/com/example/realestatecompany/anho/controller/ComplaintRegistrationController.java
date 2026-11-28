@@ -6,7 +6,7 @@ import javafx.scene.control.TextField;
 
 public class ComplaintRegistrationController {
     @javafx.fxml.FXML
-    private ComboBox categoryComboBox;
+    private ComboBox<String> categoryComboBox;
     @javafx.fxml.FXML
     private TextArea complaintDetailsTextArea;
     @javafx.fxml.FXML
