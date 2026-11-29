@@ -19,7 +19,6 @@ public class DefineMilestoneController {
     @javafx.fxml.FXML
     private TextField milestoneNameTextField;
 
-
     private ArrayList<Project> projectList;
 
     Alert alert = new Alert(Alert.AlertType.ERROR);
