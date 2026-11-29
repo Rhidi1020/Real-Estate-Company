@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="671.0" prefWidth="870.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.realestatecompany.atika.MeetingRoomManagementController">
+   <children>
+      <Text fx:id="MeetingRoomManagementTableView" fill="#7b1d1d" layoutX="274.0" layoutY="59.0" strokeType="OUTSIDE" strokeWidth="0.0" text="MEETING ROOM MANAGEMENT" textAlignment="CENTER">
+         <font>
+            <Font name="System Bold" size="20.0" />
+         </font>
+      </Text>
+      <Text layoutX="60.0" layoutY="126.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Room Name">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Text>
+      <Text layoutX="60.0" layoutY="155.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Room Number">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Text>
+      <Text layoutX="60.0" layoutY="185.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Capacity        ">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Text>
+      <Text layoutX="60.0" layoutY="213.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Location">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Text>
+      <Text layoutX="60.0" layoutY="240.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Room Status">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Text>
+      <Text layoutX="476.0" layoutY="126.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Search Room">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Text>
+      <TextField fx:id="RoomNumberTextField" layoutX="167.0" layoutY="137.0" />
+      <TextField fx:id="CapacityTextField" layoutX="167.0" layoutY="167.0" />
+      <TextField fx:id="LocationTextField" layoutX="167.0" layoutY="195.0" />
+      <ComboBox fx:id="RoomNameComboBox" layoutX="167.0" layoutY="108.0" prefWidth="150.0" />
+      <ComboBox fx:id="RoomStatusComboBox" layoutX="166.0" layoutY="221.0" prefWidth="150.0" />
+      <Text layoutX="478.0" layoutY="155.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Room Name">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Text>
+      <ComboBox fx:id="SearchRoomNameComboBox" layoutX="571.0" layoutY="137.0" prefWidth="150.0" />
+      <Button layoutX="561.0" layoutY="183.0" mnemonicParsing="false" onAction="#HandleRoomSearchButton" text="Search">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Button>
+      <Button layoutX="109.0" layoutY="270.0" mnemonicParsing="false" onAction="#HandleAddMeetingRoomButton" text="Add Meeting Room">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Button>
+      <Label fx:id="AddTextLabel" layoutX="93.0" layoutY="318.0" text="Meeting Room Added Successfully" />
+      <TableView fx:id="MeetingRoomTableView" layoutX="58.0" layoutY="357.0" prefHeight="200.0" prefWidth="585.0">
+        <columns>
+          <TableColumn fx:id="RoomIdCol" prefWidth="86.39999008178711" text="Room ID" />
+          <TableColumn fx:id="NameCol" prefWidth="89.5999755859375" text="Name " />
+            <TableColumn fx:id="NumberCol" prefWidth="104.00001525878906" text="Number " />
+            <TableColumn fx:id="CapacityCol" prefWidth="84.79998779296875" text="Capacity " />
+            <TableColumn fx:id="LocationCol" prefWidth="94.39996337890625" text="Location " />
+            <TableColumn fx:id="StatusCol" prefWidth="128.00006103515625" text="Status" />
+        </columns>
+      </TableView>
+      <Button layoutX="478.0" layoutY="263.0" mnemonicParsing="false" onAction="#HandleChangeStatusButton" text="Change Status">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Button>
+      <Button layoutX="478.0" layoutY="302.0" mnemonicParsing="false" onAction="#HandleViewDetailsButton" text="View Details">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="670.0" prefWidth="870.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.realestatecompany.atika.MeetingRoomBookingController">
+   <children>
+      <Text fill="#863838" layoutX="326.0" layoutY="48.0" strokeType="OUTSIDE" strokeWidth="0.0" text="BOOK MEETING ROOM">
+         <font>
+            <Font name="System Bold" size="20.0" />
+         </font>
+      </Text>
+      <Text layoutX="54.0" layoutY="116.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Room ">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Text>
+      <Text layoutX="54.0" layoutY="204.0" strokeType="OUTSIDE" strokeWidth="0.0" text="End Time">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Text>
+      <Text layoutX="54.0" layoutY="174.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Start Time">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Text>
+      <Text layoutX="54.0" layoutY="146.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Booking Date">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Text>
+      <Text layoutX="54.0" layoutY="235.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Booked For">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Text>
+      <Text layoutX="54.0" layoutY="269.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Purpose">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Text>
+      <Text layoutX="54.0" layoutY="302.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Attendees       ">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Text>
+      <TextField fx:id="StartTimeTextField" layoutX="144.0" layoutY="157.0" />
+      <TextField fx:id="EndTimeTextField" layoutX="144.0" layoutY="186.0" />
+      <TextField fx:id="BookedForTextField" layoutX="144.0" layoutY="217.0" />
+      <TextField fx:id="PurposeTextField" layoutX="144.0" layoutY="250.0" />
+      <TextField fx:id="AttendeesTextField" layoutX="144.0" layoutY="293.0" />
+      <ComboBox fx:id="BookRoomComboBox" layoutX="144.0" layoutY="98.0" prefWidth="150.0" />
+      <DatePicker fx:id="BookingDateDatePicker" layoutX="144.0" layoutY="127.0" />
+      <Text layoutX="482.0" layoutY="145.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Room ">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Text>
+      <ComboBox fx:id="SearchBookRoomComboBox" layoutX="535.0" layoutY="127.0" prefWidth="150.0" />
+      <Text layoutX="482.0" layoutY="106.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Search Room">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Text>
+      <Button layoutX="144.0" layoutY="390.0" mnemonicParsing="false" onAction="#HandleconfirmBookingButton" text="Confirm Booking" />
+      <Button layoutX="535.0" layoutY="185.0" mnemonicParsing="false" onAction="#HandleSearchBookMeetingRoomButton" text="Search" />
+      <TableView fx:id="BookMeetingRoomTableView" layoutX="54.0" layoutY="439.0" prefHeight="200.0" prefWidth="698.0">
+         <columns>
+            <TableColumn fx:id="BookingIdCol" prefWidth="120.79998397827148" text="Booking ID" />
+            <TableColumn fx:id="RoomCol" prefWidth="113.60002136230469" text=" Room" />
+            <TableColumn fx:id="DateCol" prefWidth="108.0" text="Date" />
+            <TableColumn fx:id="StartTimeCol" prefWidth="108.0" text="Start Time" />
+            <TableColumn fx:id="EndTimeCol" prefWidth="124.79998779296875" text="End Time" />
+            <TableColumn fx:id="StatusCol" prefWidth="124.79998779296875" text="Status" />
+         </columns>
+      </TableView>
+      <CheckBox fx:id="IsBookedCheckBox" layoutX="144.0" layoutY="335.0" mnemonicParsing="false" text="Booked" />
+      <CheckBox fx:id="SearchIsBookedCheckBox" layoutX="535.0" layoutY="161.0" mnemonicParsing="false" text="Booked" />
+   </children>
+</AnchorPane>

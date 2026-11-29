@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="670.0" prefWidth="870.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.realestatecompany.atika.InvestmentRequestsController">
+   <children>
+      <Text layoutX="60.0" layoutY="100.0" text="Investment" />
+      <ComboBox fx:id="InvestmentComboBox" layoutX="160.0" layoutY="80.0" prefWidth="180.0" />
+      <Text layoutX="60.0" layoutY="145.0" text="Request Type" />
+      <ComboBox fx:id="RequestTypeComboBox" layoutX="160.0" layoutY="125.0" prefWidth="180.0" />
+      <Text layoutX="60.0" layoutY="190.0" text="Description" />
+      <TextArea fx:id="DescriptionTextArea" layoutX="160.0" layoutY="170.0" prefHeight="70.0" prefWidth="350.0" />
+      <Text layoutX="60.0" layoutY="280.0" text="Attachment" />
+      <TextField fx:id="AttachmentTextField" layoutX="160.0" layoutY="260.0" prefWidth="350.0" />
+      <Button layoutX="160.0" layoutY="310.0" onAction="#handleSubmitRequestButton" text="Submit Request" />
+      <Button layoutX="300.0" layoutY="310.0" onAction="#handleViewDetailsButton" text="View Details" />
+      <Button layoutX="410.0" layoutY="310.0" onAction="#handleCancelRequestButton" text="Cancel Request" />
+      <TableView fx:id="RequestTableView" layoutX="60.0" layoutY="360.0" prefHeight="220.0" prefWidth="750.0">
+         <columns>
+            <TableColumn fx:id="RequestIdCol" prefWidth="120.0" text="Request ID" />
+            <TableColumn fx:id="ProjectCol" prefWidth="150.0" text="Project" />
+            <TableColumn fx:id="RequestTypeCol" prefWidth="176.800048828125" text="Request Type" />
+            <TableColumn fx:id="DateCol" prefWidth="137.5999755859375" text="Request Date" />
+            <TableColumn fx:id="StatusCol" prefWidth="164.7999267578125" text="Status" />
+         </columns>
+      </TableView>
+      <Text fx:id="MeetingRoomManagementTableView" fill="#7b1d1d" layoutX="320.0" layoutY="57.0" strokeType="OUTSIDE" strokeWidth="0.0" text="INVESTMENT REQUESTS" textAlignment="CENTER">
+         <font>
+            <Font name="System Bold" size="20.0" />
+         </font>
+      </Text>
+   </children>
+</AnchorPane>

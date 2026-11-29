@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="670.0" prefWidth="870.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.realestatecompany.atika.BrokerAgentVisitRegisterController">
+   <children>
+      <Text fill="#863838" layoutX="217.0" layoutY="54.0" strokeType="OUTSIDE" strokeWidth="0.0" text="          BROKER &amp; AGENT VISIT REGISTER">
+         <font>
+            <Font name="System Bold" size="20.0" />
+         </font>
+      </Text>
+      <Text layoutX="44.0" layoutY="106.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Name">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Text>
+      <Text layoutX="42.0" layoutY="139.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Phone">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Text>
+      <Text layoutX="43.0" layoutY="172.0" strokeType="OUTSIDE" strokeWidth="0.0" text="E-mail">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Text>
+      <Text layoutX="42.0" layoutY="204.0" strokeType="OUTSIDE" strokeWidth="0.0" text="NID">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Text>
+      <Text layoutX="42.0" layoutY="235.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Agent Type ">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Text>
+      <Text layoutX="40.0" layoutY="270.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Visit Purpose ">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Text>
+      <Text layoutX="40.0" layoutY="302.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Project">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Text>
+      <Text layoutX="40.0" layoutY="340.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Meeting Person">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Text>
+      <Text layoutX="36.0" layoutY="375.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Visit Date">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Text>
+      <Button layoutX="150.0" layoutY="413.0" mnemonicParsing="false" onAction="#HandleRegisterVistButton" text="Register Visit">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Button>
+      <TableView fx:id="BrokerAgentVisitRegisterTableView" layoutX="39.0" layoutY="456.0" prefHeight="200.0" prefWidth="571.0">
+        <columns>
+          <TableColumn fx:id="NameCol" prefWidth="120.79998397827148" text="Name" />
+          <TableColumn fx:id="AgencyCol" prefWidth="113.60002136230469" text="Agency" />
+            <TableColumn fx:id="VisitDateCol" prefWidth="108.0" text="Visit Date" />
+            <TableColumn fx:id="PurposeCol" prefWidth="108.0" text="Purpose" />
+            <TableColumn fx:id="StatusCol" prefWidth="124.79998779296875" text="Status" />
+        </columns>
+      </TableView>
+      <TextField fx:id="NameTextField" layoutX="151.0" layoutY="99.0" />
+      <TextField fx:id="phoneTextField" layoutX="151.0" layoutY="131.0" />
+      <TextField fx:id="EmailTextField" layoutX="151.0" layoutY="164.0" />
+      <TextField fx:id="NIDTextField" layoutX="151.0" layoutY="196.0" />
+      <TextField fx:id="VisitPurposeTextField" layoutX="151.0" layoutY="262.0" />
+      <TextField fx:id="ProjectTextField" layoutX="151.0" layoutY="294.0" />
+      <TextField fx:id="MeetingPersonTextField" layoutX="151.0" layoutY="322.0" />
+      <ComboBox fx:id="AgentTypeComboBox" layoutX="150.0" layoutY="227.0" prefWidth="150.0" />
+      <DatePicker fx:id="VisitDateDatePicker" layoutX="151.0" layoutY="360.0" />
+      <CheckBox fx:id="OnVisitCheckBox" layoutX="151.0" layoutY="386.0" mnemonicParsing="false" text="on Visit " />
+      <Text layoutX="451.0" layoutY="182.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Visit Status">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Text>
+      <Text layoutX="448.0" layoutY="136.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Agent Type ">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Text>
+      <ComboBox fx:id="SearchAgentTypeComboBox" layoutX="535.0" layoutY="127.0" prefWidth="150.0" />
+      <Text layoutX="448.0" layoutY="115.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Search">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Text>
+      <CheckBox fx:id="SearchOnVisitCheckBox" layoutX="535.0" layoutY="168.0" mnemonicParsing="false" text="on Visit " />
+      <Button layoutX="451.0" layoutY="204.0" mnemonicParsing="false" onAction="#HandleSearchAgentButton" text="Search Agent">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Button>
+      <Button layoutX="451.0" layoutY="246.0" mnemonicParsing="false" onAction="#HandleUpdateStatusButton" text="Update Status">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Button>
+      <Text layoutX="39.0" layoutY="400.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Visit Status">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Text>
+   </children>
+</AnchorPane>
