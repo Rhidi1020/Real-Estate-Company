@@ -16,25 +16,18 @@ import javafx.scene.control.cell.PropertyValueFactory;
 import java.util.ArrayList;
 
 public class CancelMeetingRoomBookingController {
-
     @FXML
     private TableColumn<MeetingRoomBooking, String> RoomCol;
-
     @FXML
     private TableColumn<MeetingRoomBooking, String> StatusCol;
-
     @FXML
     private DatePicker BookingDateDatePicker;
-
     @FXML
     private TextArea CancelReasonTextArea;
-
     @FXML
     private TableView<MeetingRoomBooking> CancelMeetingRoomTableView;
-
     @FXML
     private TableColumn<MeetingRoomBooking, String> StartTimeCol;
-
     @FXML
     private TableColumn<MeetingRoomBooking, String> EndTimeCol;
 

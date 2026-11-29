@@ -6,6 +6,9 @@ module com.example.realestatecompany {
     requires com.example.realestatecompany;
 
     opens com.example.realestatecompany to javafx.fxml;
+    // PropertyValueFactory reads model getters by reflection, so the model packages must be open to javafx.base
+    opens com.example.realestatecompany.salesExecutive to javafx.base;
+    opens com.example.realestatecompany.legalOfficer to javafx.base;
     opens com.example.realestatecompany.anho.controller to javafx.fxml;
     opens com.example.realestatecompany.Rhidi to javafx.fxml;
     opens com.example.realestatecompany.Atika to javafx.fxml;

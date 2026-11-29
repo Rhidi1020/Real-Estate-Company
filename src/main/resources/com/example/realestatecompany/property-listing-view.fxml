@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="532.0" prefWidth="900.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.realestatecompany.PropertyListingViewController">
+   <children>
+      <Text layoutX="20.0" layoutY="35.0" style="-fx-font-size: 18px; -fx-font-weight: bold;" text="Goal 5: Manage Property Listings" />
+      <Text layoutX="20.0" layoutY="77.0" text="Property ID" />
+      <TextField fx:id="propertyIdTextField" layoutX="165.0" layoutY="60.0" prefWidth="190.0" promptText="e.g. P-101" />
+      <Text layoutX="20.0" layoutY="115.0" text="Property Name" />
+      <TextField fx:id="propertyNameTextField" layoutX="165.0" layoutY="98.0" prefWidth="190.0" />
+      <Text layoutX="20.0" layoutY="153.0" text="Property Type" />
+      <ComboBox fx:id="propertyTypeComboBox" layoutX="165.0" layoutY="136.0" prefWidth="190.0" promptText="Select Type" />
+      <Text layoutX="20.0" layoutY="191.0" text="Location" />
+      <TextField fx:id="locationTextField" layoutX="165.0" layoutY="174.0" prefWidth="190.0" />
+      <Text layoutX="20.0" layoutY="229.0" text="Price (BDT)" />
+      <TextField fx:id="priceTextField" layoutX="165.0" layoutY="212.0" prefWidth="190.0" />
+      <Text layoutX="385.0" layoutY="77.0" text="Area (sq ft)" />
+      <TextField fx:id="areaSqFtTextField" layoutX="530.0" layoutY="60.0" prefWidth="190.0" />
+      <Text layoutX="385.0" layoutY="115.0" text="Availability" />
+      <ComboBox fx:id="availabilityStatusComboBox" layoutX="530.0" layoutY="98.0" prefWidth="190.0" promptText="Select Status" />
+      <Text layoutX="385.0" layoutY="153.0" text="Description" />
+      <TextField fx:id="propertyDescriptionTextField" layoutX="530.0" layoutY="136.0" prefWidth="190.0" />
+      <Button layoutX="735.0" layoutY="60.0" mnemonicParsing="false" onAction="#handleAddListingButton" prefWidth="145.0" text="Add Listing" />
+      <Button layoutX="735.0" layoutY="98.0" mnemonicParsing="false" onAction="#handleUpdateListingButton" prefWidth="145.0" text="Update Selected" />
+      <Button layoutX="735.0" layoutY="136.0" mnemonicParsing="false" onAction="#handleDeleteListingButton" prefWidth="145.0" text="Delete" />
+      <Button layoutX="735.0" layoutY="174.0" mnemonicParsing="false" onAction="#handleClearButton" prefWidth="145.0" text="Clear Form" />
+      <Button layoutX="735.0" layoutY="212.0" mnemonicParsing="false" onAction="#handleBackButton" prefWidth="145.0" text="Back" />
+      <TableView fx:id="propertyListingTableView" layoutX="20.0" layoutY="262.0" prefHeight="250.0" prefWidth="860.0" onMouseClicked="#handleTableClick">
+        <columns>
+          <TableColumn fx:id="propertyIdCol" prefWidth="107.5" text="ID" />
+          <TableColumn fx:id="propertyNameCol" prefWidth="107.5" text="Name" />
+          <TableColumn fx:id="propertyTypeCol" prefWidth="107.5" text="Type" />
+          <TableColumn fx:id="locationCol" prefWidth="107.5" text="Location" />
+          <TableColumn fx:id="priceCol" prefWidth="107.5" text="Price" />
+          <TableColumn fx:id="areaSqFtCol" prefWidth="107.5" text="Area (sq ft)" />
+          <TableColumn fx:id="availabilityStatusCol" prefWidth="107.5" text="Status" />
+          <TableColumn fx:id="propertyDescriptionCol" prefWidth="107.5" text="Description" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>
