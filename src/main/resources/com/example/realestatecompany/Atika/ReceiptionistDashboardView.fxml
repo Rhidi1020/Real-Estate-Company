@@ -6,7 +6,7 @@
 <?import javafx.scene.text.Text?>
 
 
-<AnchorPane prefHeight="635.0" prefWidth="816.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.realestatecompany.atika.ReceptionistDashboardViewController">
+<AnchorPane prefHeight="635.0" prefWidth="816.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.realestatecompany.Atika.ReceptionistDashboardViewController">
    <children>
       <Text fill="#9e1111" layoutX="271.0" layoutY="69.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Real Estate Company" textAlignment="CENTER">
          <font>

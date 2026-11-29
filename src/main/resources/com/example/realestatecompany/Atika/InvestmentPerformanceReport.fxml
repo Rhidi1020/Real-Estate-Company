@@ -11,7 +11,7 @@
 <?import javafx.scene.text.Text?>
 
 
-<AnchorPane prefHeight="670.0" prefWidth="870.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.realestatecompany.atika.InvestmentPerformanceReportController">
+<AnchorPane prefHeight="670.0" prefWidth="870.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.realestatecompany.Atika.InvestmentPerformanceReportController">
    <children>
       <Text fill="#7b1d1d" layoutX="247.0" layoutY="58.0" strokeType="OUTSIDE" strokeWidth="0.0" text="INVESTMENT PERFORMANCE REPORT" textAlignment="CENTER">
          <font>

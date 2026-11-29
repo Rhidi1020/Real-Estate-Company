@@ -12,7 +12,7 @@
 <?import javafx.scene.text.Text?>
 
 
-<AnchorPane prefHeight="671.0" prefWidth="870.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.realestatecompany.atika.InvestmentPortfolioController">
+<AnchorPane prefHeight="671.0" prefWidth="870.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.realestatecompany.Atika.InvestmentPortfolioController">
    <children>
       <Text fx:id="MeetingRoomManagementTableView" fill="#7b1d1d" layoutX="293.0" layoutY="55.0" strokeType="OUTSIDE" strokeWidth="0.0" text="MY INVESTMENT PORTFOLIO" textAlignment="CENTER">
          <font>

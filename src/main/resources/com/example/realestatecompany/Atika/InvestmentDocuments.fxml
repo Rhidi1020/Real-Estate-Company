@@ -10,7 +10,7 @@
 <?import javafx.scene.text.Text?>
 
 
-<AnchorPane prefHeight="670.0" prefWidth="868.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.realestatecompany.atika.InvestmentDocumentsController">
+<AnchorPane prefHeight="670.0" prefWidth="868.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.realestatecompany.Atika.InvestmentDocumentsController">
    <children>
       <Text fx:id="transportArrangementTableView" fill="#863838" layoutX="262.0" layoutY="55.0" strokeType="OUTSIDE" strokeWidth="0.0" text="MY INVESTMENT DOCUMENTS" wrappingWidth="329.58868408203125">
          <font>

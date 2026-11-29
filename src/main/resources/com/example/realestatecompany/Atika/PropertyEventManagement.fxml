@@ -11,7 +11,7 @@
 <?import javafx.scene.text.Font?>
 <?import javafx.scene.text.Text?>
 
-<AnchorPane prefHeight="670.0" prefWidth="870.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.realestatecompany.atika.PropertyEventManagementController">
+<AnchorPane prefHeight="670.0" prefWidth="870.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.realestatecompany.Atika.PropertyEventManagementController">
    <children>
       <Text fx:id="transportArrangementTableView" fill="#863838" layoutX="257.0" layoutY="68.0" strokeType="OUTSIDE" strokeWidth="0.0" text=" PROPERTY EVENT MANAGEMENT" wrappingWidth="329.58868408203125">
          <font>

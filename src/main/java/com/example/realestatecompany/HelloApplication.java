@@ -14,13 +14,13 @@ public class HelloApplication extends Application {
 
         FXMLLoader fxmlLoader = new FXMLLoader(
                 HelloApplication.class.getResource(
-                        "login-view.fxml"
+                        "Login-View.fxml"
                 )
         );
 
         Scene scene = new Scene(fxmlLoader.load());
 
-        stage.setTitle("Receptionist Dashboard");
+        stage.setTitle("Login");
         stage.setScene(scene);
         stage.show();
     }
