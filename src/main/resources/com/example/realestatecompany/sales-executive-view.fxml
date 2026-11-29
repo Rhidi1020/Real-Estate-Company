@@ -1,20 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <?import javafx.scene.control.Button?>
-<?import javafx.scene.control.Label?>
 <?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
 
-
-<AnchorPane prefHeight="580.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.realestatecompany.SalesExecutiveViewController">
+<AnchorPane prefHeight="537.0" prefWidth="520.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.realestatecompany.SalesExecutiveViewController">
    <children>
-      <Button layoutX="224.0" layoutY="116.0" mnemonicParsing="false" onAction="#openManageLeadsButton" text="Manage Customer Leads" />
-      <Button layoutX="220.0" layoutY="162.0" mnemonicParsing="false" onAction="#openSearchAndMatchPropertiesButton" text="Search &amp; Match Properties" />
-      <Button layoutX="219.0" layoutY="204.0" mnemonicParsing="false" onAction="#openHandleCustomerInquiriesButton" text="Handle Customer Inquiries" />
-      <Button layoutX="230.0" layoutY="249.0" mnemonicParsing="false" onAction="#openCreatePromotionalAdButton" text="Create Promotional Ad" />
-      <Button layoutX="223.0" layoutY="290.0" mnemonicParsing="false" onAction="#openManagePropertyListingsButton" text="Manage Property Listings" />
-      <Button layoutX="230.0" layoutY="376.0" mnemonicParsing="false" onAction="#openTrackAdEngagementButton" text="Track Ad Engagement" />
-      <Button layoutX="227.0" layoutY="414.0" mnemonicParsing="false" onAction="#openRecordConfirmedSalesButton" text="Record Confirmed Sales" />
-      <Label fx:id="salesExecutiveDashboardLabel" layoutX="225.0" layoutY="51.0" prefHeight="51.0" prefWidth="151.0" text="Sales Executive Dashboard" />
-      <Button layoutX="237.0" layoutY="332.0" mnemonicParsing="false" onAction="#openScheduleSiteVisitsButton" text="Schedule Site Visits" />
+      <Text layoutX="40.0" layoutY="50.0" style="-fx-font-size: 22px; -fx-font-weight: bold;" text="Sales Executive Dashboard" />
+      <Text layoutX="40.0" layoutY="78.0" text="User-9 - choose a task" />
+      <Button layoutX="40.0" layoutY="105.0" mnemonicParsing="false" onAction="#openManageLeadsButton" prefHeight="34.0" prefWidth="440.0" text="1. Manage Customer Leads" />
+      <Button layoutX="40.0" layoutY="149.0" mnemonicParsing="false" onAction="#openSearchAndMatchPropertiesButton" prefHeight="34.0" prefWidth="440.0" text="2. Search &amp; Match Properties" />
+      <Button layoutX="40.0" layoutY="193.0" mnemonicParsing="false" onAction="#openHandleCustomerInquiriesButton" prefHeight="34.0" prefWidth="440.0" text="3. Handle Customer Inquiries" />
+      <Button layoutX="40.0" layoutY="237.0" mnemonicParsing="false" onAction="#openCreatePromotionalAdButton" prefHeight="34.0" prefWidth="440.0" text="4. Create Promotional Ad" />
+      <Button layoutX="40.0" layoutY="281.0" mnemonicParsing="false" onAction="#openManagePropertyListingsButton" prefHeight="34.0" prefWidth="440.0" text="5. Manage Property Listings" />
+      <Button layoutX="40.0" layoutY="325.0" mnemonicParsing="false" onAction="#openScheduleSiteVisitsButton" prefHeight="34.0" prefWidth="440.0" text="6. Schedule Site Visits" />
+      <Button layoutX="40.0" layoutY="369.0" mnemonicParsing="false" onAction="#openTrackAdEngagementButton" prefHeight="34.0" prefWidth="440.0" text="7. Track Ad Engagement" />
+      <Button layoutX="40.0" layoutY="413.0" mnemonicParsing="false" onAction="#openRecordConfirmedSalesButton" prefHeight="34.0" prefWidth="440.0" text="8. Record Confirmed Sales" />
+      <Button layoutX="40.0" layoutY="467.0" mnemonicParsing="false" onAction="#handleLogoutButton" prefWidth="120.0" text="Logout" />
    </children>
 </AnchorPane>

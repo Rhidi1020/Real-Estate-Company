@@ -1,16 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import javafx.geometry.Insets?>
-<?import javafx.scene.control.Label?>
-<?import javafx.scene.layout.VBox?>
-
 <?import javafx.scene.control.Button?>
-<VBox alignment="CENTER" spacing="20.0" xmlns:fx="http://javafx.com/fxml"
-      fx:controller="com.example.realestatecompany.HelloController">
-  <padding>
-    <Insets bottom="20.0" left="20.0" right="20.0" top="20.0"/>
-  </padding>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
 
-  <Label fx:id="welcomeText"/>
-  <Button text="Hello!" onAction="#onHelloButtonClick"/>
-</VBox>
+<AnchorPane prefHeight="223.0" prefWidth="520.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.realestatecompany.HelloController">
+   <children>
+      <Text layoutX="40.0" layoutY="50.0" style="-fx-font-size: 22px; -fx-font-weight: bold;" text="East West Properties" />
+      <Text layoutX="40.0" layoutY="78.0" text="Bashundhara - select a user to continue" />
+      <Button layoutX="40.0" layoutY="105.0" mnemonicParsing="false" onAction="#openSalesExecutiveButton" prefHeight="34.0" prefWidth="440.0" text="User-9: Sales Executive" />
+      <Button layoutX="40.0" layoutY="149.0" mnemonicParsing="false" onAction="#openLegalOfficerButton" prefHeight="34.0" prefWidth="440.0" text="User-10: Legal Officer" />
+   </children>
+</AnchorPane>

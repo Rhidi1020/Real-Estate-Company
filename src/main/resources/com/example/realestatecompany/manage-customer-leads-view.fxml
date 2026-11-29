@@ -19,17 +19,18 @@
       <TextField fx:id="preferredLocationTextField" layoutX="128.0" layoutY="245.0" />
       <Text layoutX="46.0" layoutY="49.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Lead ID" />
       <Text layoutX="22.0" layoutY="84.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Customer Name" />
-      <Text layoutX="67.0" layoutY="120.0" strokeType="OUTSIDE" strokeWidth="0.0" />
       <Text layoutX="21.0" layoutY="155.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Customer Phone" />
       <Text layoutX="16.0" layoutY="192.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Customer Address" />
       <Text layoutX="47.0" layoutY="226.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Budget" />
-      <ComboBox fx:id="statusComboBox" layoutX="133.0" layoutY="288.0" prefWidth="150.0" promptText="Select Status" />
+      <Text layoutX="70.0" layoutY="300.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Status" />
+      <ComboBox fx:id="statusComboBox" layoutX="128.0" layoutY="283.0" prefWidth="150.0" promptText="Select Status" />
       <Button layoutX="443.0" layoutY="36.0" mnemonicParsing="false" onAction="#handleAddLeadButton" text="Add Lead" />
       <Button layoutX="430.0" layoutY="74.0" mnemonicParsing="false" onAction="#handleUpdateStatus" text="Update Status" />
-      <Button layoutX="455.0" layoutY="145.0" mnemonicParsing="false" onAction="#handleBackButton" text="Back" />
-      <TableView fx:id="manageCustomerLeadTableView" layoutY="396.0" prefHeight="277.0" prefWidth="617.0">
+      <Button layoutX="436.0" layoutY="146.0" mnemonicParsing="false" onAction="#handleUpdateProfileButton" text="Update Profile" />
+      <Button layoutX="455.0" layoutY="220.0" mnemonicParsing="false" onAction="#handleBackButton" text="Back" />
+      <TableView fx:id="manageCustomerLeadsTableView" layoutY="396.0" onMouseClicked="#handleTableClick" prefHeight="277.0" prefWidth="617.0">
         <columns>
-          <TableColumn fx:id="idcol" prefWidth="79.0" text="ID" />
+          <TableColumn fx:id="idCol" prefWidth="79.0" text="ID" />
           <TableColumn fx:id="nameCol" prefWidth="74.0" text="Name" />
             <TableColumn fx:id="emailCol" prefWidth="76.0" text="Email" />
             <TableColumn fx:id="phoneCol" prefWidth="76.0" text="Phone" />
