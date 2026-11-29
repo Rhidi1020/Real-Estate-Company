@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="537.0" prefWidth="520.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.realestatecompany.SalesExecutiveViewController">
+   <children>
+      <Text layoutX="40.0" layoutY="50.0" style="-fx-font-size: 22px; -fx-font-weight: bold;" text="Sales Executive Dashboard" />
+      <Text layoutX="40.0" layoutY="78.0" text="User-9 - choose a task" />
+      <Button layoutX="40.0" layoutY="105.0" mnemonicParsing="false" onAction="#openManageLeadsButton" prefHeight="34.0" prefWidth="440.0" text="1. Manage Customer Leads" />
+      <Button layoutX="40.0" layoutY="149.0" mnemonicParsing="false" onAction="#openSearchAndMatchPropertiesButton" prefHeight="34.0" prefWidth="440.0" text="2. Search &amp; Match Properties" />
+      <Button layoutX="40.0" layoutY="193.0" mnemonicParsing="false" onAction="#openHandleCustomerInquiriesButton" prefHeight="34.0" prefWidth="440.0" text="3. Handle Customer Inquiries" />
+      <Button layoutX="40.0" layoutY="237.0" mnemonicParsing="false" onAction="#openCreatePromotionalAdButton" prefHeight="34.0" prefWidth="440.0" text="4. Create Promotional Ad" />
+      <Button layoutX="40.0" layoutY="281.0" mnemonicParsing="false" onAction="#openManagePropertyListingsButton" prefHeight="34.0" prefWidth="440.0" text="5. Manage Property Listings" />
+      <Button layoutX="40.0" layoutY="325.0" mnemonicParsing="false" onAction="#openScheduleSiteVisitsButton" prefHeight="34.0" prefWidth="440.0" text="6. Schedule Site Visits" />
+      <Button layoutX="40.0" layoutY="369.0" mnemonicParsing="false" onAction="#openTrackAdEngagementButton" prefHeight="34.0" prefWidth="440.0" text="7. Track Ad Engagement" />
+      <Button layoutX="40.0" layoutY="413.0" mnemonicParsing="false" onAction="#openRecordConfirmedSalesButton" prefHeight="34.0" prefWidth="440.0" text="8. Record Confirmed Sales" />
+      <Button layoutX="40.0" layoutY="467.0" mnemonicParsing="false" onAction="#handleLogoutButton" prefWidth="120.0" text="Logout" />
+   </children>
+</AnchorPane>
