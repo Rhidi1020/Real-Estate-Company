@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.realestatecompany.afia.controller.GenerateDeliveryHistoryReportController">
+   <children>
+      <TableView fx:id="deliveryHistoryTableView" layoutX="35.0" layoutY="93.0" prefHeight="200.0" prefWidth="529.0">
+        <columns>
+          <TableColumn fx:id="deliveryIdColumn" prefWidth="95.20001220703125" text="Delivery ID" />
+            <TableColumn fx:id="quotationIdColumn" prefWidth="108.0" text="Quotation ID" />
+            <TableColumn fx:id="quantityColumn" prefWidth="103.199951171875" text="Quantity" />
+            <TableColumn fx:id="deliveryDateColumn" prefWidth="111.99993896484375" text="Delivery Date" />
+            <TableColumn fx:id="statusColumn" prefWidth="110.40008544921875" text="Status" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>

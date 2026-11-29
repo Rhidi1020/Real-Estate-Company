@@ -14,10 +14,8 @@ public class DefineMilestoneController {
 
     @javafx.fxml.FXML
     private ComboBox<String> projectComboBox;
-
     @javafx.fxml.FXML
     private DatePicker targetDatePicker;
-
     @javafx.fxml.FXML
     private TextField milestoneNameTextField;
 

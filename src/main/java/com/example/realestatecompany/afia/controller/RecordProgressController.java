@@ -15,19 +15,14 @@ public class RecordProgressController {
 
     @javafx.fxml.FXML
     private ComboBox<String> statusComboBox;
-
     @javafx.fxml.FXML
     private TextField progressPercentageField;
-
     @javafx.fxml.FXML
     private ComboBox<String> projectComboBox;
-
     @javafx.fxml.FXML
     private TextArea descriptionTextArea;
-
     @javafx.fxml.FXML
     private ComboBox<String> milestoneComboBox;
-
     @javafx.fxml.FXML
     private DatePicker progressDatePicker;
 
