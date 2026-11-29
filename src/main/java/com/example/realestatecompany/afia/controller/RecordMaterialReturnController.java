@@ -26,16 +26,12 @@ public class RecordMaterialReturnController {
 
     @FXML
     private ComboBox<String> materialComboBox;
-
     @FXML
     private DatePicker returnDatePicker;
-
     @FXML
     private TextField returnQuantityTextField;
-
     @FXML
     private ComboBox<String> reasonComboBox;
-
     @FXML
     private ComboBox<String> deliveryComboBox;
 

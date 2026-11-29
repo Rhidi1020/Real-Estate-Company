@@ -38,20 +38,21 @@ public class RecordIssueController {
         File projectFile = new File("Project.bin");
 
         if (projectFile.exists()) {
-            try {
-                FileInputStream fis = new FileInputStream(projectFile);
-                ObjectInputStream ois = new ObjectInputStream(fis);
+            try (ObjectInputStream ois =
+                         new ObjectInputStream(new FileInputStream(projectFile))) {
 
                 while (true) {
-                    Project project = (Project) ois.readObject();
-                    projectList.add(project);
+                    try {
+                        Project project = (Project) ois.readObject();
+                        projectList.add(project);
 
-                    projectComboBox.getItems().add(
-                            project.getProjectId() + " - " + project.getName()
-                    );
+                        projectComboBox.getItems().add(
+                                project.getProjectId() + " - " + project.getName()
+                        );
+                    } catch (EOFException e) {
+                        break;
+                    }
                 }
-
-            } catch (EOFException e) {
 
             } catch (Exception e) {
                 Alert alert = new Alert(Alert.AlertType.ERROR);
@@ -63,16 +64,17 @@ public class RecordIssueController {
         File issueFile = new File("ProjectIssue.bin");
 
         if (issueFile.exists()) {
-            try {
-                FileInputStream fis = new FileInputStream(issueFile);
-                ObjectInputStream ois = new ObjectInputStream(fis);
+            try (ObjectInputStream ois =
+                         new ObjectInputStream(new FileInputStream(issueFile))) {
 
                 while (true) {
-                    ProjectIssue issue = (ProjectIssue) ois.readObject();
-                    issueList.add(issue);
+                    try {
+                        ProjectIssue issue = (ProjectIssue) ois.readObject();
+                        issueList.add(issue);
+                    } catch (EOFException e) {
+                        break;
+                    }
                 }
-
-            } catch (EOFException e) {
 
             } catch (Exception e) {
                 Alert alert = new Alert(Alert.AlertType.ERROR);
@@ -151,11 +153,20 @@ public class RecordIssueController {
         );
 
         try {
-            FileOutputStream fos = new FileOutputStream("ProjectIssue.bin", true);
-            AppendableObjectOutputStream aoos = new AppendableObjectOutputStream(fos);
+            File file = new File("ProjectIssue.bin");
 
-            aoos.writeObject(issue);
-            aoos.close();
+            if (file.exists() && file.length() > 0) {
+                try (AppendableObjectOutputStream aoos =
+                             new AppendableObjectOutputStream(
+                                     new FileOutputStream(file, true))) {
+                    aoos.writeObject(issue);
+                }
+            } else {
+                try (ObjectOutputStream oos =
+                             new ObjectOutputStream(new FileOutputStream(file))) {
+                    oos.writeObject(issue);
+                }
+            }
 
             issueList.add(issue);
 

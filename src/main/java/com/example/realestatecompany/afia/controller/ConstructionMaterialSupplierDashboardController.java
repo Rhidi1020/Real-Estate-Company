@@ -61,7 +61,11 @@ public class ConstructionMaterialSupplierDashboardController {
     }
 
     @FXML
-    public void generateDeliveryHistoryReportButtonOnAction(ActionEvent actionEvent) {
+    public void generateDeliveryHistoryReportButtonOnAction(ActionEvent actionEvent) throws IOException {
+        WindowHelper.newWindow(
+                "/com/example/realestatecompany/afia/construction_material_supplier/generate-delivery-history-report.fxml",
+                "Delivery History Report"
+        );
     }
 
     @FXML

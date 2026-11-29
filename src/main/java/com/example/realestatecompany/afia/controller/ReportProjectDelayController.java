@@ -27,13 +27,10 @@ public class ReportProjectDelayController {
 
     @FXML
     private Label plannedDelayedCompletionDateLabel;
-
     @FXML
     private TextArea delayReasonTextArea;
-
     @FXML
     private ComboBox<String> projectComboBox;
-
     @FXML
     private DatePicker revisedCompletionDatePicker;
 

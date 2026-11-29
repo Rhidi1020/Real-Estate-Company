@@ -16,13 +16,10 @@ public class AddMaterialController {
 
     @FXML
     private ComboBox<String> categoryComboBox;
-
     @FXML
     private TextField unitPriceTextField;
-
     @FXML
     private TextField availableQuantityTextField;
-
     @FXML
     private TextField materialNameTextField;
 
