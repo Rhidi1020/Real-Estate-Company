@@ -9,6 +9,7 @@ import javafx.scene.control.*;
 import javafx.stage.Stage;
 
 import java.io.IOException;
+import java.util.ArrayList;
 
 public class CreateCompanyPolicyController
 {
@@ -21,6 +22,8 @@ public class CreateCompanyPolicyController
     @javafx.fxml.FXML
     private TextArea descriptionTextArea;
 
+    ArrayList<CreateCompanyPolicy> createCompanyPolicyArrayList = new ArrayList<>();
+
     @javafx.fxml.FXML
     public void initialize() {
         categoryComboBox.getItems().addAll("Employee Policy","Financial Policy", "Leave Policy");
@@ -30,6 +33,18 @@ public class CreateCompanyPolicyController
 
     @javafx.fxml.FXML
     public void createCompanyPolicyOA(ActionEvent actionEvent) {
+
+        String policyTitel= policyTitleTextFields.getText();
+        String category= categoryComboBox.getValue();
+        String description= descriptionTextArea.getText();
+
+        CreateCompanyPolicy ccp = new CreateCompanyPolicy(
+                policyTitel,
+                category,
+                description
+
+        );
+
     }
 
     @javafx.fxml.FXML
