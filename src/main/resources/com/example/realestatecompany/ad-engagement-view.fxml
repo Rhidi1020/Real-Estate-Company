@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="742.0" prefWidth="900.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.realestatecompany.AdEngagementViewController">
+   <children>
+      <Text layoutX="20.0" layoutY="35.0" style="-fx-font-size: 18px; -fx-font-weight: bold;" text="Goal 7: Track &amp; Analyze Ad Engagement" />
+      <Text layoutX="20.0" layoutY="77.0" text="New Views" />
+      <TextField fx:id="newViewsTextField" layoutX="165.0" layoutY="60.0" prefWidth="190.0" promptText="e.g. 500" />
+      <Text layoutX="20.0" layoutY="115.0" text="New Clicks" />
+      <TextField fx:id="newClicksTextField" layoutX="165.0" layoutY="98.0" prefWidth="190.0" promptText="e.g. 40" />
+      <Text layoutX="20.0" layoutY="153.0" text="Platform" />
+      <ComboBox fx:id="platformFilterComboBox" layoutX="165.0" layoutY="136.0" prefWidth="190.0" promptText="All Platforms" />
+      <Button layoutX="735.0" layoutY="60.0" mnemonicParsing="false" onAction="#handleRecordEngagementButton" prefWidth="145.0" text="Record Engagement" />
+      <Button layoutX="735.0" layoutY="98.0" mnemonicParsing="false" onAction="#handleFilterButton" prefWidth="145.0" text="Filter Platform" />
+      <Button layoutX="735.0" layoutY="136.0" mnemonicParsing="false" onAction="#handleAnalyzeButton" prefWidth="145.0" text="Analyze" />
+      <Button layoutX="735.0" layoutY="174.0" mnemonicParsing="false" onAction="#handleShowAllButton" prefWidth="145.0" text="Show All" />
+      <Button layoutX="735.0" layoutY="212.0" mnemonicParsing="false" onAction="#handleBackButton" prefWidth="145.0" text="Back" />
+      <TableView fx:id="engagementTableView" layoutX="20.0" layoutY="262.0" prefHeight="250.0" prefWidth="860.0">
+        <columns>
+          <TableColumn fx:id="adIdCol" prefWidth="107.5" text="Ad ID" />
+          <TableColumn fx:id="propertyIdCol" prefWidth="107.5" text="Property" />
+          <TableColumn fx:id="adTitleCol" prefWidth="107.5" text="Title" />
+          <TableColumn fx:id="platformCol" prefWidth="107.5" text="Platform" />
+          <TableColumn fx:id="adBudgetCol" prefWidth="107.5" text="Budget" />
+          <TableColumn fx:id="viewsCountCol" prefWidth="107.5" text="Views" />
+          <TableColumn fx:id="clicksCountCol" prefWidth="107.5" text="Clicks" />
+          <TableColumn fx:id="adStatusCol" prefWidth="107.5" text="Status" />
+        </columns>
+      </TableView>
+      <TextArea fx:id="analysisTextArea" layoutX="20.0" layoutY="532.0" prefHeight="190.0" prefWidth="860.0" style="-fx-font-family: monospace;" wrapText="true" />
+   </children>
+</AnchorPane>

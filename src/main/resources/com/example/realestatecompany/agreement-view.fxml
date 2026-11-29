@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="742.0" prefWidth="900.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.realestatecompany.AgreementViewController">
+   <children>
+      <Text layoutX="20.0" layoutY="35.0" style="-fx-font-size: 18px; -fx-font-weight: bold;" text="Legal Goal 2: Purchase &amp; Lease Agreements" />
+      <Text layoutX="20.0" layoutY="77.0" text="Agreement ID" />
+      <TextField fx:id="agreementIdTextField" layoutX="165.0" layoutY="60.0" prefWidth="190.0" promptText="e.g. AG-001" />
+      <Text layoutX="20.0" layoutY="115.0" text="Property" />
+      <ComboBox fx:id="propertyIdComboBox" layoutX="165.0" layoutY="98.0" prefWidth="190.0" promptText="Select Property" />
+      <Text layoutX="20.0" layoutY="153.0" text="Agreement Type" />
+      <ComboBox fx:id="agreementTypeComboBox" layoutX="165.0" layoutY="136.0" prefWidth="190.0" promptText="Purchase / Lease" />
+      <Text layoutX="20.0" layoutY="191.0" text="Party Name" />
+      <TextField fx:id="partyNameTextField" layoutX="165.0" layoutY="174.0" prefWidth="190.0" promptText="Buyer or tenant" />
+      <Text layoutX="20.0" layoutY="229.0" text="Amount (BDT)" />
+      <TextField fx:id="agreementAmountTextField" layoutX="165.0" layoutY="212.0" prefWidth="190.0" promptText="Price or monthly rent" />
+      <Text layoutX="385.0" layoutY="77.0" text="Lease Duration (months)" />
+      <TextField fx:id="leaseDurationTextField" layoutX="530.0" layoutY="60.0" prefWidth="190.0" promptText="Lease only" />
+      <Text layoutX="385.0" layoutY="115.0" text="Agreement Date" />
+      <DatePicker fx:id="agreementDatePicker" layoutX="530.0" layoutY="98.0" prefWidth="190.0" />
+      <Button layoutX="735.0" layoutY="60.0" mnemonicParsing="false" onAction="#handleDraftAgreementButton" prefWidth="145.0" text="Draft Agreement" />
+      <Button layoutX="735.0" layoutY="98.0" mnemonicParsing="false" onAction="#handleGenerateDocumentButton" prefWidth="145.0" text="Generate Document" />
+      <Button layoutX="735.0" layoutY="136.0" mnemonicParsing="false" onAction="#handleMarkSignedButton" prefWidth="145.0" text="Mark Signed" />
+      <Button layoutX="735.0" layoutY="174.0" mnemonicParsing="false" onAction="#handleDeleteButton" prefWidth="145.0" text="Delete" />
+      <Button layoutX="735.0" layoutY="212.0" mnemonicParsing="false" onAction="#handleBackButton" prefWidth="145.0" text="Back" />
+      <TableView fx:id="agreementTableView" layoutX="20.0" layoutY="262.0" prefHeight="250.0" prefWidth="860.0">
+        <columns>
+          <TableColumn fx:id="agreementIdCol" prefWidth="107.5" text="Agreement ID" />
+          <TableColumn fx:id="propertyIdCol" prefWidth="107.5" text="Property" />
+          <TableColumn fx:id="agreementTypeCol" prefWidth="107.5" text="Type" />
+          <TableColumn fx:id="partyNameCol" prefWidth="107.5" text="Party" />
+          <TableColumn fx:id="agreementAmountCol" prefWidth="107.5" text="Amount" />
+          <TableColumn fx:id="leaseDurationMonthsCol" prefWidth="107.5" text="Months" />
+          <TableColumn fx:id="agreementDateCol" prefWidth="107.5" text="Date" />
+          <TableColumn fx:id="agreementStatusCol" prefWidth="107.5" text="Status" />
+        </columns>
+      </TableView>
+      <TextArea fx:id="agreementTextArea" layoutX="20.0" layoutY="532.0" prefHeight="190.0" prefWidth="860.0" style="-fx-font-family: monospace;" wrapText="true" />
+   </children>
+</AnchorPane>
