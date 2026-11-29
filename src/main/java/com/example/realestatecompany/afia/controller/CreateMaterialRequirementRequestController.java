@@ -19,16 +19,12 @@ public class CreateMaterialRequirementRequestController {
 
     @FXML
     private ComboBox<String> priorityComboBox;
-
     @FXML
     private DatePicker requiredDatePicker;
-
     @FXML
     private ComboBox<String> materialComboBox;
-
     @FXML
     private ComboBox<String> projectComboBox;
-
     @FXML
     private TextField quantityTextField;
 
@@ -41,7 +37,6 @@ public class CreateMaterialRequirementRequestController {
         projectList = new ArrayList<Project>();
         materialList = new ArrayList<Material>();
 
-        // Load Projects
         File f = new File("Project.bin");
 
         if (f.exists()) {

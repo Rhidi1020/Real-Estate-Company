@@ -13,6 +13,8 @@ import javafx.scene.control.cell.PropertyValueFactory;
 import javafx.stage.Stage;
 
 import java.io.IOException;
+import java.time.LocalDate;
+import java.util.ArrayList;
 
 public class AddCompanyBranchController
 {
@@ -35,6 +37,8 @@ public class AddCompanyBranchController
     @javafx.fxml.FXML
     private Label addCompanyBranchLabel;
 
+    ArrayList<AddCompanyBranch> companyBranchArrayList = new ArrayList<>();
+
     @javafx.fxml.FXML
     public void initialize() {
         branchNameTC.setCellValueFactory(new PropertyValueFactory<>("branchName"));
@@ -46,6 +50,21 @@ public class AddCompanyBranchController
 
     @javafx.fxml.FXML
     public void addCompanyBranchOA(ActionEvent actionEvent) {
+
+        String branchName= branchNameTextFields.getText();
+        String address= addressTextFields.getText();
+        String contactNumber= contactNumberTextFields.getText();
+        String email = emailTextFields.getText();
+
+        //String branchName, String address, String contactNumber, String email
+        AddCompanyBranch acb = new AddCompanyBranch(
+                branchName,
+                address,
+                contactNumber,
+                email
+        );
+
+
     }
 
     @javafx.fxml.FXML

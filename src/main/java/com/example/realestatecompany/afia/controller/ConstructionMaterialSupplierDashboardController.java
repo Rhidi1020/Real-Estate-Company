@@ -14,9 +14,12 @@ public class ConstructionMaterialSupplierDashboardController {
     }
 
     @FXML
-    public void issueSupplyInvoiceButtonOnAction(ActionEvent actionEvent) {
+    public void issueSupplyInvoiceButtonOnAction(ActionEvent actionEvent) throws IOException {
+        WindowHelper.newWindow(
+                "/com/example/realestatecompany/afia/construction_material_supplier/issue-supply-invoice.fxml",
+                "Issue Supply Invoice"
+        );
     }
-
     @FXML
     public void addMaterialButtonOnAction(ActionEvent actionEvent) throws IOException {
         WindowHelper.newWindow(

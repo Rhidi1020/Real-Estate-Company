@@ -5,14 +5,13 @@ import javafx.event.ActionEvent;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Node;
 import javafx.scene.Scene;
-import javafx.scene.control.Alert;
-import javafx.scene.control.ComboBox;
-import javafx.scene.control.TableColumn;
-import javafx.scene.control.TextField;
+import javafx.scene.control.*;
 import javafx.scene.control.cell.PropertyValueFactory;
 import javafx.stage.Stage;
 
 import java.io.IOException;
+import java.time.LocalDate;
+import java.util.ArrayList;
 
 public class GeneratePaymentReceiptController
 {
@@ -33,6 +32,13 @@ public class GeneratePaymentReceiptController
     @javafx.fxml.FXML
     private ComboBox<String> paymentMethodNameComboBox;
 
+
+
+    @javafx.fxml.FXML
+    private DatePicker paymentDateDatePicker;
+
+    ArrayList<GeneratePaymentReceipt> paymentReceiptList = new ArrayList<>();
+
     @javafx.fxml.FXML
     public void initialize() {
         amountTC.setCellValueFactory(new PropertyValueFactory<>("amount"));
@@ -45,6 +51,25 @@ public class GeneratePaymentReceiptController
 
     @javafx.fxml.FXML
     public void generatePaymentReceiptOA(ActionEvent actionEvent) {
+
+        int clientID = Integer.parseInt(clientIDTextField.getText());
+        int paymentID = Integer.parseInt(paymentIDTextField.getText());
+        float amount = Float.parseFloat(amountTextField.getText());
+        String paymentMethodName = paymentMethodNameComboBox.getValue();
+        LocalDate paymentDate = paymentDateDatePicker.getValue();
+
+        //int clientID, int paymentID, float amount, String paymentMethodName, LocalDate paymentDate
+        GeneratePaymentReceipt gpr= new GeneratePaymentReceipt(
+                clientID,
+                paymentID,
+                amount,
+                paymentMethodName,
+                paymentDate
+        );
+
+
+
+
     }
 
     @javafx.fxml.FXML
