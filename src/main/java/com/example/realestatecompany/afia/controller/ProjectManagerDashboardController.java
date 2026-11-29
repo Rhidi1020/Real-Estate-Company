@@ -61,7 +61,11 @@ public class ProjectManagerDashboardController
     }
 
     @javafx.fxml.FXML
-    public void reportProjectDelayButtonOnAction(ActionEvent actionEvent) {
+    public void reportProjectDelayButtonOnAction(ActionEvent actionEvent) throws IOException {
+        WindowHelper.newWindow(
+                "/com/example/realestatecompany/afia/project_manager/report-project-delay.fxml",
+                "Report Project Delay"
+        );
     }
 
     @javafx.fxml.FXML
