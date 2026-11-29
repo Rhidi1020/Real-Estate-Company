@@ -10,6 +10,7 @@ import javafx.scene.control.cell.PropertyValueFactory;
 import javafx.stage.Stage;
 
 import java.io.IOException;
+import java.util.ArrayList;
 
 public class AddCompanyDepartmentController
 {
@@ -24,6 +25,9 @@ public class AddCompanyDepartmentController
     @javafx.fxml.FXML
     private TableColumn<String,AddCompanyDepartment> descriptionTC;
 
+
+    ArrayList<AddCompanyDepartment> companyDepartmentArrayList = new ArrayList<>();
+
     @javafx.fxml.FXML
     public void initialize() {
         departmentNameTC.setCellValueFactory(new PropertyValueFactory<>("departmentName"));
@@ -33,7 +37,16 @@ public class AddCompanyDepartmentController
 
     @javafx.fxml.FXML
     public void addCompanyDepatmentOA(ActionEvent actionEvent) {
+        String departmentName= departmentNameTextFields.getText();
+        String description= descriptionFieldsTextArea.getText();
+
+        //String departmentName, String descriptionFields
+        AddCompanyDepartment acd = new AddCompanyDepartment(
+                departmentName,
+                description
+        );
     }
+
 
     @javafx.fxml.FXML
     public void LoadOA(ActionEvent actionEvent) {

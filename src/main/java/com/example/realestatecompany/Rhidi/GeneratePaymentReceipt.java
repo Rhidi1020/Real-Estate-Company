@@ -8,12 +8,12 @@ public class GeneratePaymentReceipt {
     private String paymentMethodName;
     private LocalDate paymentDate;
 
-    public GeneratePaymentReceipt(int clientID, int paymentID, float amount, String paymentMethodName, LocalDate paymentDate) {
+    public int getClientID() {
+        return clientID;
+    }
+
+    public void setClientID(int clientID) {
         this.clientID = clientID;
-        this.paymentID = paymentID;
-        this.amount = amount;
-        this.paymentMethodName = paymentMethodName;
-        this.paymentDate = paymentDate;
     }
 
     public int getPaymentID() {
@@ -22,14 +22,6 @@ public class GeneratePaymentReceipt {
 
     public void setPaymentID(int paymentID) {
         this.paymentID = paymentID;
-    }
-
-    public int getClientID() {
-        return clientID;
-    }
-
-    public void setClientID(int clientID) {
-        this.clientID = clientID;
     }
 
     public float getAmount() {
@@ -65,5 +57,15 @@ public class GeneratePaymentReceipt {
                 ", paymentMethodName='" + paymentMethodName + '\'' +
                 ", paymentDate=" + paymentDate +
                 '}';
+    }
+
+    public GeneratePaymentReceipt(int clientID, int paymentID, float amount, String paymentMethodName, LocalDate paymentDate) {
+        this.clientID = clientID;
+        this.paymentID = paymentID;
+        this.amount = amount;
+        this.paymentMethodName = paymentMethodName;
+        this.paymentDate = paymentDate;
+
+
     }
 }
