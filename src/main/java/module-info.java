@@ -16,7 +16,8 @@ module com.example.realestatecompany {
     requires java.xml;
     //requires com.example.realestatecompany;
     requires javafx.graphics;
-    requires com.example//.realestatecompany;
+    //requires com.example.realestatecompany;
+    //requires com.example.realestatecompany;
     //requires com.example.realestatecompany;
     //requires com.example.realestatecompany;
     //requires com.example.realestatecompany;
