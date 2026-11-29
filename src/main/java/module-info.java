@@ -5,6 +5,7 @@ module com.example.realestatecompany {
     requires javafx.graphics;
 
     opens com.example.realestatecompany to javafx.fxml;
+    opens com.example.realestatecompany.anho.controller to javafx.fxml;
     opens com.example.realestatecompany.Rhidi to javafx.fxml;
     opens com.example.realestatecompany.Atika to javafx.fxml;
     opens com.example.realestatecompany.Atika.user to javafx.fxml;
