@@ -11,6 +11,7 @@ import javafx.stage.Stage;
 
 import java.io.IOException;
 import java.time.LocalDate;
+import java.util.ArrayList;
 
 public class ApproveBudgetProposalController
 {
@@ -33,6 +34,8 @@ public class ApproveBudgetProposalController
     @javafx.fxml.FXML
     private TableColumn<String, ApproveBudgetProposal> statusTC;
 
+    ArrayList<AddCompanyBranch> companyBranchArrayList = new ArrayList<>();
+
     @javafx.fxml.FXML
     public void initialize() {
         projectNameTC.setCellValueFactory(new PropertyValueFactory<>("projectName"));
@@ -43,6 +46,19 @@ public class ApproveBudgetProposalController
 
     @javafx.fxml.FXML
     public void approveBudgetProposalOA(ActionEvent actionEvent) {
+        String projectName = projectNameTexField.getText();
+        float purposeAmount= Float.parseFloat(purposeAmountTextField.getText());
+        LocalDate submissionDate = submissionDateDatePicker.getValue();
+        String status= satusTextArea.getText();
+
+        ApproveBudgetProposal abp = new ApproveBudgetProposal(
+                projectName,
+                purposeAmount,
+                status,
+                submissionDate
+
+        );
+
     }
 
 

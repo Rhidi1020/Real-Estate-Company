@@ -17,10 +17,10 @@ public class AccountantDashboardController
 
     @javafx.fxml.FXML
     public void verifyTransactionOA(ActionEvent actionEvent) throws IOException {
-        FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource(""));
+        FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("VerifyTransaction-View.fxml"));
         Scene scene = new Scene(fxmlLoader.load());
         Stage stage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
-        stage.setTitle("");
+        stage.setTitle("Verify Transaction");
         stage.setScene(scene);
         stage.show();
     }
@@ -37,30 +37,30 @@ public class AccountantDashboardController
 
     @javafx.fxml.FXML
     public void generatePaymentReceiptOA(ActionEvent actionEvent) throws IOException {
-        FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource(""));
+        FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("GeneratePaymentReceipt-View.fxml"));
         Scene scene = new Scene(fxmlLoader.load());
         Stage stage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
-        stage.setTitle("");
+        stage.setTitle("Payment Receipt");
         stage.setScene(scene);
         stage.show();
     }
 
     @javafx.fxml.FXML
     public void generateFinancialReportOA(ActionEvent actionEvent) throws IOException {
-        FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource(""));
+        FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("GenerateFinancialReport-View.fxml"));
         Scene scene = new Scene(fxmlLoader.load());
         Stage stage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
-        stage.setTitle("");
+        stage.setTitle("Financial Report");
         stage.setScene(scene);
         stage.show();
     }
 
     @javafx.fxml.FXML
     public void updatePaymentMethodOA(ActionEvent actionEvent) throws IOException {
-        FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource(""));
+        FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("UpdatePaymentMethod-View.fxml"));
         Scene scene = new Scene(fxmlLoader.load());
         Stage stage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
-        stage.setTitle("");
+        stage.setTitle("Update Payment Method");
         stage.setScene(scene);
         stage.show();
     }
@@ -77,20 +77,20 @@ public class AccountantDashboardController
 
     @javafx.fxml.FXML
     public void trackCompanyExpensesOA(ActionEvent actionEvent) throws IOException {
-        FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource(""));
+        FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("TrackCompanyExpenses-View.fxml"));
         Scene scene = new Scene(fxmlLoader.load());
         Stage stage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
-        stage.setTitle("");
+        stage.setTitle("Company Expenses");
         stage.setScene(scene);
         stage.show();
     }
 
     @javafx.fxml.FXML
     public void trackPendingPaymentOA(ActionEvent actionEvent) throws IOException {
-        FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource(""));
+        FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("TrackPendingPayments-View.fxml"));
         Scene scene = new Scene(fxmlLoader.load());
         Stage stage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
-        stage.setTitle("");
+        stage.setTitle("Pending payments");
         stage.setScene(scene);
         stage.show();
     }

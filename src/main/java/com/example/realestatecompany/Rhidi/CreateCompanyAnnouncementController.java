@@ -9,6 +9,7 @@ import javafx.scene.control.*;
 import javafx.stage.Stage;
 
 import java.io.IOException;
+import java.util.ArrayList;
 
 
 public class CreateCompanyAnnouncementController
@@ -22,6 +23,8 @@ public class CreateCompanyAnnouncementController
     @javafx.fxml.FXML
     private TextArea descriptionTextArea;
 
+    ArrayList<CreateCompanyAnnouncement> companyAnnouncementArrayList = new ArrayList<>();
+
     @javafx.fxml.FXML
     public void initialize() {
         categoryComboBox.getItems().addAll("General Announcement","Company notice","Meeting Notice","Policy Update");
@@ -30,6 +33,16 @@ public class CreateCompanyAnnouncementController
 
     @javafx.fxml.FXML
     public void createCompanyAnnouncementOA(ActionEvent actionEvent) {
+
+        String announcementTitel= announcementTitelTextFields.getText();
+        String category= categoryComboBox.getValue();
+        String description= descriptionTextArea.getText();
+
+        CreateCompanyAnnouncement cca = new CreateCompanyAnnouncement(
+                announcementTitel,
+                category,
+                description
+        );
     }
 
     @javafx.fxml.FXML

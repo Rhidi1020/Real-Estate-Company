@@ -3,6 +3,7 @@ module com.example.realestatecompany {
     requires javafx.fxml;
     requires java.xml;
     requires javafx.graphics;
+    requires com.example.realestatecompany;
 
     opens com.example.realestatecompany to javafx.fxml;
     opens com.example.realestatecompany.anho.controller to javafx.fxml;
