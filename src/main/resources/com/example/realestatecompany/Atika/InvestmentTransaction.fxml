@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="670.0" prefWidth="871.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.realestatecompany.Atika.InvestmentTransactionController">
+   <children>
+      <Text fx:id="MeetingRoomManagementTableView" fill="#7b1d1d" layoutX="284.0" layoutY="69.0" strokeType="OUTSIDE" strokeWidth="0.0" text="INVESTMENT TRANSACTIONS" textAlignment="CENTER">
+         <font>
+            <Font name="System Bold" size="20.0" />
+         </font>
+      </Text>
+      <Text layoutX="60.0" layoutY="100.0" text="Project" />
+      <Text layoutX="60.0" layoutY="140.0" text="Transaction Type" />
+      <Text layoutX="60.0" layoutY="180.0" text="Amount" />
+      <Text layoutX="410.0" layoutY="100.0" text="Payment Date" />
+      <Text layoutX="410.0" layoutY="140.0" text="Payment Method" />
+      <Text layoutX="410.0" layoutY="180.0" text="Reference Number" />
+      <Button layoutX="160.0" layoutY="210.0" onAction="#handleSaveTransactionButton" text="Save Transaction" />
+      <Button layoutX="300.0" layoutY="210.0" onAction="#handleSearchTransactionButton" text="Search" />
+      <Button layoutX="390.0" layoutY="210.0" onAction="#handleViewTransactionButton" text="View Details" />
+      <TextField fx:id="ProjectTextField" layoutX="160.0" layoutY="92.0" />
+      <TextField fx:id="AmountTextField" layoutX="160.0" layoutY="163.0" />
+      <TextField fx:id="ReferenceNumberTextField" layoutX="524.0" layoutY="163.0" />
+      <ComboBox fx:id="TransactionTypeComboBox" layoutX="160.0" layoutY="132.0" prefWidth="150.0" />
+      <ComboBox fx:id="PaymentMethodComboBox" layoutX="523.0" layoutY="130.0" prefWidth="150.0" />
+      <DatePicker fx:id="PaymentDateDatePicker" layoutX="517.0" layoutY="91.0" />
+      <TableView fx:id="TransactionTableView" layoutX="60.0" layoutY="260.0" prefHeight="330.0" prefWidth="750.0">
+         <columns>
+            <TableColumn fx:id="TransactionIdCol" prefWidth="129.60000228881836" text="Transaction ID" />
+            <TableColumn fx:id="TypeCol" prefWidth="116.00001525878906" text="Type" />
+            <TableColumn fx:id="AmountCol" prefWidth="112.0" text="Amount" />
+            <TableColumn fx:id="DateCol" prefWidth="104.0" text="Date" />
+            <TableColumn fx:id="MethodCol" prefWidth="148.0" text="Method" />
+            <TableColumn fx:id="ReferenceCol" prefWidth="140.79998779296875" text="Reference" />
+         </columns>
+      </TableView>
+   </children>
+</AnchorPane>
