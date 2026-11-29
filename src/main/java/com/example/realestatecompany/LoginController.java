@@ -172,9 +172,9 @@ public class LoginController
 
         }
         if(enterIDTextfield.getText().equals("7")){
-            if (enterPasswordTextField.getText().equals("X")){
+            if (enterPasswordTextField.getText().equals("Project Manager")){
                 try {
-                    FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("X"));
+                    FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("/com/example/realestatecompany/afia/project_manager/project-manager-dashboard.fxml"));
                     Scene scene = new Scene(fxmlLoader.load());
                     Stage stage2 = new Stage();
                     stage2.setTitle("Hello!");
@@ -194,9 +194,9 @@ public class LoginController
 
         }
         if(enterIDTextfield.getText().equals("8")){
-            if (enterPasswordTextField.getText().equals("X")){
+            if (enterPasswordTextField.getText().equals("Construction Material Supplier")){
                 try {
-                    FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("X"));
+                    FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("/com/example/realestatecompany/afia/construction_material_supplier/construction-material-supplier-dashboard.fxml"));
                     Scene scene = new Scene(fxmlLoader.load());
                     Stage stage2 = new Stage();
                     stage2.setTitle("Hello!");
