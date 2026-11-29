@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="670.0" prefWidth="870.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.realestatecompany.Atika.InvestmentPerformanceReportController">
+   <children>
+      <Text fill="#7b1d1d" layoutX="247.0" layoutY="58.0" strokeType="OUTSIDE" strokeWidth="0.0" text="INVESTMENT PERFORMANCE REPORT" textAlignment="CENTER">
+         <font>
+            <Font name="System Bold" size="20.0" />
+         </font>
+      </Text>
+      <Text layoutX="60.0" layoutY="100.0" text="Project" />
+      <ComboBox fx:id="ProjectComboBox" layoutX="155.0" layoutY="83.0" prefWidth="160.0" />
+      <Text layoutX="60.0" layoutY="140.0" text="Total Invested" />
+      <TextField fx:id="TotalInvestedTextField" editable="false" layoutX="155.0" layoutY="123.0" />
+      <Text layoutX="340.0" layoutY="100.0" text="From" />
+      <DatePicker fx:id="FromDatePicker" layoutX="390.0" layoutY="80.0" />
+      <Text layoutX="60.0" layoutY="188.0" text="Total Transactions" />
+      <TextField fx:id="TotalTransactionsTextField" editable="false" layoutX="172.0" layoutY="171.0" />
+      <Text layoutX="340.0" layoutY="125.0" text="To" />
+      <DatePicker fx:id="ToDatePicker" layoutX="390.0" layoutY="117.0" />
+      <Button layoutX="522.0" layoutY="184.0" onAction="#handleFilterReportButton" text="Filter" />
+      <TableView fx:id="PerformanceTableView" layoutX="60.0" layoutY="256.0" prefHeight="330.0" prefWidth="750.0">
+         <columns>
+            <TableColumn fx:id="ProjectCol" prefWidth="150.0" text="Project" />
+            <TableColumn fx:id="AmountCol" prefWidth="153.59999084472656" text="Investment Amount" />
+            <TableColumn fx:id="DateCol" prefWidth="136.800048828125" text="Investment Date" />
+            <TableColumn fx:id="TransactionCol" prefWidth="157.5999755859375" text="Transaction Activity" />
+            <TableColumn fx:id="StatusCol" prefWidth="151.99993896484375" text="Portfolio Status" />
+         </columns>
+      </TableView>
+      <Button layoutX="335.0" layoutY="600.0" onAction="#handleDownloadReportButton" text="Download Report" />
+   </children>
+</AnchorPane>
