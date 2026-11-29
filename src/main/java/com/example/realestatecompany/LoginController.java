@@ -20,6 +20,7 @@ public class LoginController
 
     @javafx.fxml.FXML
     public void loginOA(ActionEvent actionEvent) {
+        System.out.println("login");
         if(enterIDTextfield.getText().isEmpty()){
             Alert a = new Alert(Alert.AlertType.ERROR);
             a.setHeaderText("Enter Id");
@@ -36,6 +37,7 @@ public class LoginController
             a.showAndWait();
         }
         if(enterIDTextfield.getText().equals("1")){
+            System.out.println("id");
             if (enterPasswordTextField.getText().equals("CEO")){
                 try {
                     FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("CEODashboard-View.fxml"));
@@ -79,17 +81,20 @@ public class LoginController
 
         }
         if(enterIDTextfield.getText().equals("3")){
-            if (enterPasswordTextField.getText().equals("X")){
+            System.out.println("id");
+            if (enterPasswordTextField.getText().equals("Receptionist")){
                 try {
-                    FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("X"));
+                    System.out.println("rec dashboard");
+                    FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("/com/example/realestatecompany/Atika/ReceiptionistDashboardView.fxml"));
                     Scene scene = new Scene(fxmlLoader.load());
                     Stage stage2 = new Stage();
                     stage2.setTitle("Hello!");
                     stage2.setScene(scene);
                     stage2.show();
+                    return;
                 }
                 catch(Exception e){
-
+                    e.printStackTrace();
                 }
             }
             else{
@@ -100,9 +105,9 @@ public class LoginController
 
         }
         if(enterIDTextfield.getText().equals("4")){
-            if (enterPasswordTextField.getText().equals("X")){
+            if (enterPasswordTextField.getText().equals("Investor")){
                 try {
-                    FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("X"));
+                    FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("/com/example/realestatecompany/Atika/InvestorDashboard.fxml"));
                     Scene scene = new Scene(fxmlLoader.load());
                     Stage stage2 = new Stage();
                     stage2.setTitle("Hello!");
@@ -110,6 +115,7 @@ public class LoginController
                     stage2.show();
                 }
                 catch(Exception e){
+                    e.printStackTrace();
 
                 }
 

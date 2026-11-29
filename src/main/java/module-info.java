@@ -7,7 +7,17 @@ module com.example.realestatecompany {
     opens com.example.realestatecompany to javafx.fxml;
     opens com.example.realestatecompany.anho.controller to javafx.fxml;
     opens com.example.realestatecompany.Rhidi to javafx.fxml;
+    opens com.example.realestatecompany.Atika to javafx.fxml;
+    opens com.example.realestatecompany.Atika.user to javafx.fxml;
+    opens com.example.realestatecompany.Atika.nonuser to javafx.fxml;
 
     exports com.example.realestatecompany;
     exports com.example.realestatecompany.Rhidi;
+    exports com.example.realestatecompany.Atika;
+    exports com.example.realestatecompany.Atika.user;
+    exports com.example.realestatecompany.Atika.nonuser;
+    exports com.example.realestatecompany.afia.model;
+    opens com.example.realestatecompany.afia.model to javafx.fxml;
+    exports com.example.realestatecompany.afia.controller;
+    opens com.example.realestatecompany.afia.controller to javafx.fxml;
 }
