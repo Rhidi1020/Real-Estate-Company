@@ -12,6 +12,7 @@ import javafx.scene.control.TextField;
 import javafx.stage.Stage;
 
 import java.io.IOException;
+import java.util.ArrayList;
 
 public class AddEmployeeRoleController
 {
@@ -21,6 +22,8 @@ public class AddEmployeeRoleController
     private TextField roleTextFIeld;
     @javafx.fxml.FXML
     private Label addEmployeeRoleLabel;
+
+    ArrayList<AddCompanyDepartment> companyDepartmentArrayList = new ArrayList<>();
 
     @javafx.fxml.FXML
     public void initialize() {
@@ -36,10 +39,6 @@ public class AddEmployeeRoleController
         stage.show();
     }
 
-    @javafx.fxml.FXML
-    public void addEmployeeRoleOA(ActionEvent actionEvent) {
-    }
-
     public void errorAlert(String s){
         Alert a = new Alert(Alert.AlertType.ERROR);
         a.setContentText(s);
@@ -49,5 +48,19 @@ public class AddEmployeeRoleController
         Alert a = new Alert(Alert.AlertType.INFORMATION);
         a.setContentText(s);
         a.showAndWait();
+    }
+
+    @javafx.fxml.FXML
+    public void addEmployeeRoleOA(ActionEvent actionEvent) {
+
+        String roleName = roleTextFIeld.getText();
+        String roleDescriptionFields = descriptionTextArea.getText();
+
+        //String roleName, String roleDescriptionFields
+        AddEmployeeRole aer = new AddEmployeeRole(
+                roleName,
+                roleDescriptionFields
+
+        );
     }
 }

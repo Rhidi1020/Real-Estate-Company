@@ -11,6 +11,7 @@ import javafx.scene.control.TextField;
 import javafx.stage.Stage;
 
 import java.io.IOException;
+import java.util.ArrayList;
 
 public class AddPaymentMethodController
 {
@@ -23,6 +24,8 @@ public class AddPaymentMethodController
     @javafx.fxml.FXML
     private ComboBox<String> paymentMethodNameComboBox;
 
+    ArrayList<AddPaymentMethod> paymentMethodArrayList = new ArrayList<>();
+
     @javafx.fxml.FXML
     public void initialize() {
         statusComboBox.getItems().addAll("Active" , "Inactive");
@@ -33,6 +36,11 @@ public class AddPaymentMethodController
 
     @javafx.fxml.FXML
     public void addPaymentMethodOA(ActionEvent actionEvent) {
+
+        String paymentMethodName = paymentMethodIDTextField.getText();
+        String description = descriptionTextArea.getText();
+
+
     }
 
     @javafx.fxml.FXML
