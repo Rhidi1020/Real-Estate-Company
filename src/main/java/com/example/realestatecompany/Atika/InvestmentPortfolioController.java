@@ -1,5 +1,6 @@
 package com.example.realestatecompany.Atika;
 
+import com.example.realestatecompany.Atika.nonuser.Investment;
 import javafx.event.ActionEvent;
 import javafx.scene.control.*;
 import javafx.scene.text.Text;
@@ -7,11 +8,11 @@ import javafx.scene.text.Text;
 public class InvestmentPortfolioController
 {
     @javafx.fxml.FXML
-    private TableColumn ProjectCol;
+    private TableColumn<Investment,String>  ProjectCol;
     @javafx.fxml.FXML
-    private TableColumn StatusCol;
+    private TableColumn<Investment, String>  StatusCol;
     @javafx.fxml.FXML
-    private TableView InvestmentTableView;
+    private TableView<Investment>  InvestmentTableView;
     @javafx.fxml.FXML
     private Text MeetingRoomManagementTableView;
     @javafx.fxml.FXML
@@ -19,21 +20,21 @@ public class InvestmentPortfolioController
     @javafx.fxml.FXML
     private DatePicker InvestmentDateDatePicker;
     @javafx.fxml.FXML
-    private TableColumn DateCol;
+    private TableColumn<Investment, String>  DateCol;
     @javafx.fxml.FXML
-    private ComboBox StatusComboBox;
+    private ComboBox<String>  StatusComboBox;
     @javafx.fxml.FXML
-    private ComboBox InvestmentTypeComboBox;
+    private ComboBox<String>  InvestmentTypeComboBox;
     @javafx.fxml.FXML
     private TextArea NotesTextArea;
     @javafx.fxml.FXML
     private TextField InvestmentAmountTextField;
     @javafx.fxml.FXML
-    private TableColumn AmountCol;
+    private TableColumn<Investment, String>  AmountCol;
     @javafx.fxml.FXML
-    private TableColumn NotesCol;
+    private TableColumn<Investment, String>  NotesCol;
     @javafx.fxml.FXML
-    private TableColumn InvestmentIdCol;
+    private TableColumn<Investment, String>  InvestmentIdCol;
 
     @javafx.fxml.FXML
     public void initialize() {

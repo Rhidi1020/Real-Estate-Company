@@ -75,7 +75,30 @@ public class ReceptionistDashboardViewController {
     }
 
     @FXML
-    private void handleReceptionistDashboardLogOutButton(ActionEvent event) {
-        openPage(event, "login-view.fxml");
+    //private void handleReceptionistDashboardLogOutButton(ActionEvent event) {
+       // openPage(event, "login-view.fxml");
+    //}
+    public void handleReceptionistDashboardLogOutButton(ActionEvent event) {
+
+        try {
+            FXMLLoader loader = new FXMLLoader(
+                    getClass().getResource(
+                            "/com/example/realestatecompany/Login-View.fxml"
+                    )
+            );
+
+            Parent root = loader.load();
+
+            Stage stage = (Stage) ((Node) event.getSource())
+                    .getScene()
+                    .getWindow();
+
+            stage.setScene(new Scene(root));
+            stage.setTitle("Login");
+            stage.show();
+
+        } catch (IOException e) {
+            e.printStackTrace();
+        }
     }
 }

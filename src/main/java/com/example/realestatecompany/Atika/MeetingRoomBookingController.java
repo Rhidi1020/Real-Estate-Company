@@ -18,55 +18,38 @@ import java.time.LocalDate;
 import java.util.ArrayList;
 
 public class MeetingRoomBookingController {
-
     @FXML
     private TextField StartTimeTextField;
-
     @FXML
     private TextField EndTimeTextField;
-
     @FXML
     private TextField BookedForTextField;
-
     @FXML
     private TextField PurposeTextField;
-
     @FXML
     private TextField AttendeesTextField;
-
     @FXML
     private ComboBox<String> BookRoomComboBox;
-
     @FXML
     private ComboBox<String> SearchBookRoomComboBox;
-
     @FXML
     private DatePicker BookingDateDatePicker;
-
     @FXML
     private TableView<MeetingRoomBooking> BookMeetingRoomTableView;
-
     @FXML
     private TableColumn<MeetingRoomBooking, String> BookingIdCol;
-
     @FXML
     private TableColumn<MeetingRoomBooking, String> RoomCol;
-
     @FXML
     private TableColumn<MeetingRoomBooking, String> DateCol;
-
     @FXML
     private TableColumn<MeetingRoomBooking, String> StartTimeCol;
-
     @FXML
     private TableColumn<MeetingRoomBooking, String> EndTimeCol;
-
     @FXML
     private TableColumn<MeetingRoomBooking, String> StatusCol;
-
     @FXML
     private CheckBox IsBookedCheckBox;
-
     @FXML
     private CheckBox SearchIsBookedCheckBox;
 

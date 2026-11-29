@@ -1,5 +1,6 @@
 package com.example.realestatecompany.Atika;
 
+import com.example.realestatecompany.Atika.nonuser.ReturnCalculation;
 import javafx.event.ActionEvent;
 import javafx.scene.control.TableColumn;
 import javafx.scene.control.TableView;
@@ -17,15 +18,15 @@ public class ReturnCalculatorController
     @javafx.fxml.FXML
     private TextField TotalValueTextField;
     @javafx.fxml.FXML
-    private TableColumn ProfitCol;
+    private TableColumn<ReturnCalculation, Double>  ProfitCol;
     @javafx.fxml.FXML
-    private TableColumn AmountCol;
+    private TableColumn<ReturnCalculation, Double>  AmountCol;
     @javafx.fxml.FXML
     private TextField InvestmentPeriodTextField;
     @javafx.fxml.FXML
-    private TableColumn PeriodCol;
+    private TableColumn<ReturnCalculation, Integer>  PeriodCol;
     @javafx.fxml.FXML
-    private TableView ComparisonTableView;
+    private TableView<ReturnCalculation>  ComparisonTableView;
     @javafx.fxml.FXML
     private Text MeetingRoomManagementTableView;
     @javafx.fxml.FXML

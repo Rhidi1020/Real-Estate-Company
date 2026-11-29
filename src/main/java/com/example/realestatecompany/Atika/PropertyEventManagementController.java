@@ -17,57 +17,40 @@ import java.time.LocalDate;
 import java.util.ArrayList;
 
 public class PropertyEventManagementController {
-
     @FXML
     private TextField EventNameTextField;
-
     @FXML
     private TextField EndTimeTextField;
-
     @FXML
     private TextField VenueTextField;
-
     @FXML
     private TextField MaxAttendeesTextField;
-
     @FXML
     private TextField ProjectTextField;
-
     @FXML
     private TextField StartTimeTextField;
-
     @FXML
     private ComboBox<String> EventTypeComboBox;
-
     @FXML
     private DatePicker DateEventDatePicker;
-
     @FXML
     private TextArea DescriptionTextArea;
-
     @FXML
     private TableView<PropertyEvent> PropertyEventManagementTableView;
-
     @FXML
     private TableColumn<PropertyEvent, String> EventIDCol;
-
     @FXML
     private TableColumn<PropertyEvent, String> EventCol;
-
     @FXML
     private TableColumn<PropertyEvent, String> ProjectCol;
-
     @FXML
     private TableColumn<PropertyEvent, String> DateCol;
-
     @FXML
     private TableColumn<PropertyEvent, String> VenueCol;
-
     @FXML
     private TableColumn<PropertyEvent, String> StatusCol;
 
-    private static ArrayList<PropertyEvent> eventList =
-            new ArrayList<>();
+    private static ArrayList<PropertyEvent> eventList = new ArrayList<>();
 
 
     @FXML

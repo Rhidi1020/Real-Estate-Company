@@ -15,51 +15,36 @@ import javafx.scene.control.cell.PropertyValueFactory;
 import java.util.ArrayList;
 
 public class MeetingRoomManagementController {
-
     @FXML
     private ComboBox<String> SearchRoomNameComboBox;
-
     @FXML
     private Label AddTextLabel;
-
     @FXML
     private TextField LocationTextField;
-
     @FXML
     private TableColumn<MeetingRoom, String> StatusCol;
-
     @FXML
     private ComboBox<String> RoomStatusComboBox;
-
     @FXML
     private TextField CapacityTextField;
-
     @FXML
     private TableColumn<MeetingRoom, Integer> CapacityCol;
-
     @FXML
     private TableColumn<MeetingRoom, String> NameCol;
-
     @FXML
     private TextField RoomNumberTextField;
-
     @FXML
     private ComboBox<String> RoomNameComboBox;
-
     @FXML
     private TableColumn<MeetingRoom, String> NumberCol;
-
     @FXML
     private TableColumn<MeetingRoom, String> RoomIdCol;
-
     @FXML
     private TableColumn<MeetingRoom, String> LocationCol;
-
     @FXML
     private TableView<MeetingRoom> MeetingRoomTableView;
 
-    private static ArrayList<MeetingRoom> roomList =
-            new ArrayList<>();
+    private static ArrayList<MeetingRoom> roomList = new ArrayList<>();
 
     @FXML
     public void initialize() {

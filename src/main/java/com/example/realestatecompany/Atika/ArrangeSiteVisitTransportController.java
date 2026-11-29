@@ -21,46 +21,32 @@ public class ArrangeSiteVisitTransportController {
 
     @FXML
     private TextField CustomerNameTextField;
-
     @FXML
     private TextField CustomerPhoneTextField;
-
     @FXML
     private ComboBox<String> ProjectComboBox;
-
     @FXML
     private DatePicker VisitDateDatePicker;
-
     @FXML
     private TextField PickUpTimeTextField;
-
     @FXML
     private TextField PickupLocationTextField;
-
     @FXML
     private TextField PassengersTextField;
-
     @FXML
     private Text transportArrangementTableView;
-
     @FXML
     private TableView<SiteVisitTransport> TransportArrangementTableView;
-
     @FXML
     private TableColumn<SiteVisitTransport, String> ArrangementIDCol;
-
     @FXML
     private TableColumn<SiteVisitTransport, String> CustomerCol;
-
     @FXML
     private TableColumn<SiteVisitTransport, String> ProjectCol;
-
     @FXML
     private TableColumn<SiteVisitTransport, String> VehicleCol;
-
     @FXML
     private TableColumn<SiteVisitTransport, String> StatusCol;
-
     @FXML
     private TableColumn<SiteVisitTransport, String> DateCol;
 
@@ -103,22 +89,21 @@ public class ArrangeSiteVisitTransportController {
             return;
         }
 
+
+
         int passengers;
         try {
             passengers = Integer.parseInt(passengersText);
 
         } catch (NumberFormatException e) {
-            showMessage(
-                    "Passengers must be a whole number."
-            );
+            showMessage("Passengers must be a whole number.");
             return;
         }
 
 
+
         if (passengers <= 0) {
-            showMessage(
-                    "Passengers must be greater than 0."
-            );
+            showMessage("Passengers must be greater than 0.");
             return;
         }
 
@@ -148,24 +133,16 @@ public class ArrangeSiteVisitTransportController {
 
     @FXML
     public void HandleConfirmArrangementButton(ActionEvent actionEvent) {
-
         String customerName = CustomerNameTextField.getText();
-
         String phone = CustomerPhoneTextField.getText();
-
         String project = ProjectComboBox.getValue();
-
         LocalDate visitDate = VisitDateDatePicker.getValue();
-
         String pickupTime = PickUpTimeTextField.getText();
-
         String pickupLocation = PickupLocationTextField.getText();
-
         String passengersText = PassengersTextField.getText();
 
 
         if (customerName.isEmpty() || phone.isEmpty() || project == null || visitDate == null || pickupTime.isEmpty() || pickupLocation.isEmpty() || passengersText.isEmpty()) {
-
             showMessage("Please fill all required fields.");
             return;
         }
@@ -265,103 +242,61 @@ public class ArrangeSiteVisitTransportController {
     }
 
 
-    private TransportVehicle findAvailableVehicle(
-            int passengers,
-            LocalDate visitDate,
-            String pickupTime) {
+    private TransportVehicle findAvailableVehicle(int passengers, LocalDate visitDate, String pickupTime) {
 
-        ArrayList<TransportVehicle> vehicleList =
-                TransportManagementController
-                        .getVehicleList();
+        ArrayList<TransportVehicle> vehicleList = TransportManagementController.getVehicleList();
 
 
         for (TransportVehicle vehicle : vehicleList) {
 
-            if (!vehicle.getStatus()
-                    .equals("Active")) {
-
+            if (!vehicle.getStatus().equals("Active")) {
                 continue;
             }
 
 
-            if (vehicle.getSeatCapacity()
-                    < passengers) {
-
+            if (vehicle.getSeatCapacity() < passengers) {
                 continue;
             }
 
-
-            boolean alreadyAssigned =
-                    false;
-
+            boolean alreadyAssigned = false;
 
             for (SiteVisitTransport arrangement
                     : arrangementList) {
-
-                if (arrangement.getTransportId()
-                        .equals(vehicle.getVehicleId())
-                        && arrangement.getVisitDate()
-                        .equals(visitDate.toString())
-                        && arrangement.getPickupTime()
-                        .equals(pickupTime)
-                        && arrangement.getStatus()
-                        .equals("Scheduled")) {
-
+                if (arrangement.getTransportId().equals(vehicle.getVehicleId()) && arrangement.getVisitDate().equals(visitDate.toString()) && arrangement.getPickupTime().equals(pickupTime) && arrangement.getStatus().equals("Scheduled")) {
                     alreadyAssigned = true;
                     break;
                 }
             }
-
-
             if (!alreadyAssigned) {
-
                 return vehicle;
             }
         }
-
-
         return null;
     }
 
 
     private void clearFields() {
-
         CustomerNameTextField.clear();
-
         CustomerPhoneTextField.clear();
-
         ProjectComboBox.setValue(null);
-
         VisitDateDatePicker.setValue(null);
-
         PickUpTimeTextField.clear();
-
         PickupLocationTextField.clear();
-
         PassengersTextField.clear();
     }
 
 
     private void showMessage(String message) {
 
-        Alert alert =
-                new Alert(Alert.AlertType.INFORMATION);
-
-        alert.setTitle(
-                "Site Visit Transport"
-        );
-
+        Alert alert = new Alert(Alert.AlertType.INFORMATION);
+        alert.setTitle("Site Visit Transport");
         alert.setHeaderText(null);
-
         alert.setContentText(message);
-
         alert.showAndWait();
     }
 
 
-    public static ArrayList<SiteVisitTransport>
-    getArrangementList() {
-
+    public static ArrayList<SiteVisitTransport> getArrangementList() {
         return arrangementList;
     }
 }
