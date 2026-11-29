@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+
+
+<AnchorPane prefHeight="470.0" prefWidth="662.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.realestatecompany.afia.controller.IssueSupplyInvoiceController">
+   <children>
+      <ComboBox fx:id="deliveryComboBox" layoutX="54.0" layoutY="99.0" onAction="#deliveryComboBoxOnAction" prefHeight="26.0" prefWidth="197.0" promptText="Select Delivery" />
+      <Label fx:id="quotedPriceLabel" layoutX="322.0" layoutY="40.0" prefHeight="35.0" prefWidth="263.0" text="Quoted Unit Price:" />
+      <Label fx:id="deliveredQuantityLabel" layoutX="322.0" layoutY="154.0" prefHeight="35.0" prefWidth="263.0" text="Delivered Quantity:" />
+      <Label fx:id="returnedQuantityLabel" layoutX="322.0" layoutY="217.0" prefHeight="35.0" prefWidth="263.0" text="Returned Quantity:" />
+      <Label fx:id="requestedQuantityLabel" layoutX="322.0" layoutY="99.0" prefHeight="35.0" prefWidth="263.0" text="Requested Quantity:" />
+      <DatePicker fx:id="invoiceDatePicker" layoutX="65.0" layoutY="191.0" promptText="Select Invoice Date" />
+      <Button layoutX="170.0" layoutY="418.0" mnemonicParsing="false" onAction="#issueInvoiceButtonOnAction" prefHeight="26.0" prefWidth="254.0" text="Issue Supply Invoice" />
+      <Label fx:id="acceptedQuantityLabel" layoutX="322.0" layoutY="278.0" prefHeight="35.0" prefWidth="263.0" text="Accepted Quantity:" />
+      <Label fx:id="invoiceAmountLabel" layoutX="322.0" layoutY="330.0" prefHeight="35.0" prefWidth="263.0" text="Total Invoice Amount:" />
+   </children>
+</AnchorPane>
