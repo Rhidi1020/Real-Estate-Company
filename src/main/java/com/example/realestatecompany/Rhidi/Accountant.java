@@ -1,32 +1,39 @@
 package com.example.realestatecompany.Rhidi;
 
-public class Accountant {
-    private String name;
-    private int age;
-    private int nidNUmber;
-    private String address;
-    private String phoneNumber;
+import com.example.realestatecompany.Employee;
 
-    public Accountant(String name, int age, int nidNUmber, String address, String phoneNumber) {
-        this.name = name;
-        this.age = age;
+public class Accountant extends Employee {
+    protected String name;
+    protected int age;
+    protected int nidNUmber;
+    protected String address;
+    protected String phoneNumber;
+
+    public Accountant(String name, String email, String phoneNumber, int age, int nidNumber, String name1, int age1, int nidNUmber, String address, String phoneNumber1) {
+        super(name, email, phoneNumber, age, nidNumber);
+        this.name = name1;
+        this.age = age1;
         this.nidNUmber = nidNUmber;
         this.address = address;
-        this.phoneNumber = phoneNumber;
+        this.phoneNumber = phoneNumber1;
     }
 
+    @Override
     public String getName() {
         return name;
     }
 
+    @Override
     public void setName(String name) {
         this.name = name;
     }
 
+    @Override
     public int getAge() {
         return age;
     }
 
+    @Override
     public void setAge(int age) {
         this.age = age;
     }
@@ -47,10 +54,12 @@ public class Accountant {
         this.address = address;
     }
 
+    @Override
     public String getPhoneNumber() {
         return phoneNumber;
     }
 
+    @Override
     public void setPhoneNumber(String phoneNumber) {
         this.phoneNumber = phoneNumber;
     }
@@ -63,6 +72,11 @@ public class Accountant {
                 ", nidNUmber=" + nidNUmber +
                 ", address='" + address + '\'' +
                 ", phoneNumber='" + phoneNumber + '\'' +
+                ", name='" + name + '\'' +
+                ", email='" + email + '\'' +
+                ", phoneNumber='" + phoneNumber + '\'' +
+                ", age=" + age +
+                ", nidNumber=" + nidNumber +
                 '}';
     }
 }

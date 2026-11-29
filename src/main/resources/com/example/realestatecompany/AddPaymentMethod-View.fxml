@@ -1,14 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="com.example.realestatecompany.Rhidi.AddPaymentMethodController"
-            prefHeight="400.0" prefWidth="600.0">
 
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.realestatecompany.Rhidi.AddPaymentMethodController">
+   <children>
+      <Text layoutX="30.0" layoutY="145.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Payment Method Name" />
+      <TextArea fx:id="descriptionTextArea" layoutX="421.0" layoutY="66.0" prefHeight="118.0" prefWidth="150.0" />
+      <Button layoutX="51.0" layoutY="347.0" mnemonicParsing="false" onAction="#addPaymentMethodOA" text="Add Payment Method" />
+      <Text layoutX="33.0" layoutY="100.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Payment Method ID" />
+      <Text layoutX="35.0" layoutY="205.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Status" />
+      <Text layoutX="350.0" layoutY="100.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Description" />
+      <Label layoutX="233.0" layoutY="20.0" prefHeight="18.0" prefWidth="123.0" text="Add Payment Method" />
+      <TextField fx:id="paymentMethodIDTextField" layoutX="158.0" layoutY="83.0" />
+      <ComboBox fx:id="statusComboBox" layoutX="93.0" layoutY="187.0" prefWidth="150.0" />
+      <Button layoutX="379.0" layoutY="347.0" mnemonicParsing="false" onAction="#backOA" text="Back To Dashboard" />
+      <ComboBox fx:id="paymentMethodNameComboBox" layoutX="168.0" layoutY="127.0" prefWidth="150.0" />
+   </children>
 </AnchorPane>

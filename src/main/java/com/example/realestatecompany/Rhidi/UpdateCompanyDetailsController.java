@@ -39,7 +39,7 @@ public class UpdateCompanyDetailsController
         FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("CEODashboard-View.fxml"));
         Scene scene = new Scene(fxmlLoader.load());
         Stage stage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
-        stage.setTitle("Budget Proposal");
+        stage.setTitle("CEO Dashboard");
         stage.setScene(scene);
         stage.show();
     }

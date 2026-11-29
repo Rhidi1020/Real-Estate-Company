@@ -8,7 +8,7 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.text.Text?>
 
-<AnchorPane prefHeight="446.0" prefWidth="784.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.realestatecompany.Rhidi.AddCompanyBranchController">
+<AnchorPane prefHeight="443.0" prefWidth="715.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.realestatecompany.Rhidi.AddCompanyBranchController">
    <children>
       <TextField fx:id="branchNameTextFields" layoutX="120.0" layoutY="95.0" />
       <Text layoutX="23.0" layoutY="121.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Branch Name" wrappingWidth="77.60000610351562" />
