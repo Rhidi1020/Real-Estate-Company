@@ -16,19 +16,14 @@ public class LogBudgetExpenseController {
 
     @FXML
     private ComboBox<String> categoryComboBox;
-
     @FXML
     private Label remainingBudgetLabel;
-
     @FXML
     private DatePicker expenseDatePicker;
-
     @FXML
     private TextField amountTextField;
-
     @FXML
     private ComboBox<String> projectComboBox;
-
     @FXML
     private TextArea descriptionTextArea;
 
@@ -151,7 +146,7 @@ public class LogBudgetExpenseController {
         );
     }
 
-    @Deprecated
+    @FXML
     public void projectComboBoxOnAction(ActionEvent actionEvent) {
         updateRemainingBudget();
     }

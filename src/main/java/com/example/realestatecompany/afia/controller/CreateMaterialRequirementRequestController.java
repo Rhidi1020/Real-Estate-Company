@@ -57,7 +57,7 @@ public class CreateMaterialRequirementRequestController {
 
             } catch (EOFException e) {
 
-            } catch (IOException | ClassNotFoundException e) {
+            } catch (Exception e) {
                 Alert a = new Alert(Alert.AlertType.ERROR);
                 a.setContentText("Error loading projects.");
                 a.showAndWait();
@@ -79,7 +79,7 @@ public class CreateMaterialRequirementRequestController {
 
             } catch (EOFException e) {
 
-            } catch (IOException | ClassNotFoundException e) {
+            } catch (Exception e) {
                 Alert a = new Alert(Alert.AlertType.ERROR);
                 a.setContentText("Error loading materials.");
                 a.showAndWait();
@@ -116,7 +116,7 @@ public class CreateMaterialRequirementRequestController {
                 return;
             }
 
-        } catch (NumberFormatException e) {
+        } catch (Exception e) {
             Alert a = new Alert(Alert.AlertType.ERROR);
             a.setContentText("Please enter a valid quantity.");
             a.showAndWait();
@@ -175,7 +175,7 @@ public class CreateMaterialRequirementRequestController {
 
             } catch (EOFException e) {
 
-            } catch (IOException | ClassNotFoundException e) {
+            } catch (Exception e) {
                 Alert a = new Alert(Alert.AlertType.ERROR);
                 a.setContentText("Error loading existing material requests.");
                 a.showAndWait();
@@ -221,7 +221,7 @@ public class CreateMaterialRequirementRequestController {
             requiredDatePicker.setValue(null);
             priorityComboBox.setValue(null);
 
-        } catch (IOException e) {
+        } catch (Exception e) {
             Alert a = new Alert(Alert.AlertType.ERROR);
             a.setContentText("Error saving material request.");
             a.showAndWait();

@@ -1,3 +1,4 @@
+
 package com.example.realestatecompany.afia.model;
 
 import java.io.Serializable;
@@ -9,6 +10,7 @@ public class Quotation implements Serializable {
     private String requestId;
     private double quotedPrice;
     private LocalDate deliveryDate;
+    private String status;
 
     public Quotation(String quotationId, String requestId,
                      double quotedPrice, LocalDate deliveryDate) {
@@ -17,10 +19,12 @@ public class Quotation implements Serializable {
         this.requestId = requestId;
         this.quotedPrice = quotedPrice;
         this.deliveryDate = deliveryDate;
+        this.status = "Pending";
     }
 
     public String getQuotationId() {
-        return quotationId; }
+        return quotationId;
+    }
 
     public String getRequestId() {
         return requestId;
@@ -32,5 +36,13 @@ public class Quotation implements Serializable {
 
     public LocalDate getDeliveryDate() {
         return deliveryDate;
+    }
+
+    public String getStatus() {
+        return status;
+    }
+
+    public void setStatus(String status) {
+        this.status = status;
     }
 }

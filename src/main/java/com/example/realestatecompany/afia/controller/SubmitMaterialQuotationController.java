@@ -46,14 +46,18 @@ public class SubmitMaterialQuotationController {
                 FileInputStream fis = new FileInputStream(f);
                 ObjectInputStream ois = new ObjectInputStream(fis);
 
-                while (true) {
-                    Project p = (Project) ois.readObject();
-                    projectList.add(p);
+                try {
+                    while (true) {
+                        Project p = (Project) ois.readObject();
+                        projectList.add(p);
+                    }
+                } catch (EOFException e) {
+
                 }
 
-            } catch (EOFException e) {
+                ois.close();
 
-            } catch (IOException | ClassNotFoundException e) {
+            } catch (Exception e) {
                 Alert a = new Alert(Alert.AlertType.ERROR);
                 a.setContentText("Error loading projects.");
                 a.showAndWait();
@@ -67,14 +71,18 @@ public class SubmitMaterialQuotationController {
                 FileInputStream fis = new FileInputStream(f);
                 ObjectInputStream ois = new ObjectInputStream(fis);
 
-                while (true) {
-                    Material m = (Material) ois.readObject();
-                    materialList.add(m);
+                try {
+                    while (true) {
+                        Material m = (Material) ois.readObject();
+                        materialList.add(m);
+                    }
+                } catch (EOFException e) {
+
                 }
 
-            } catch (EOFException e) {
+                ois.close();
 
-            } catch (IOException | ClassNotFoundException e) {
+            } catch (Exception e) {
                 Alert a = new Alert(Alert.AlertType.ERROR);
                 a.setContentText("Error loading materials.");
                 a.showAndWait();
@@ -88,38 +96,42 @@ public class SubmitMaterialQuotationController {
                 FileInputStream fis = new FileInputStream(f);
                 ObjectInputStream ois = new ObjectInputStream(fis);
 
-                while (true) {
-                    MaterialRequest mr = (MaterialRequest) ois.readObject();
-                    requestList.add(mr);
+                try {
+                    while (true) {
+                        MaterialRequest mr = (MaterialRequest) ois.readObject();
+                        requestList.add(mr);
 
-                    String projectName = mr.getProjectId();
-                    String materialName = mr.getMaterialId();
+                        String projectName = mr.getProjectId();
+                        String materialName = mr.getMaterialId();
 
-                    for (Project p : projectList) {
-                        if (p.getProjectId().equals(mr.getProjectId())) {
-                            projectName = p.getName();
-                            break;
+                        for (Project p : projectList) {
+                            if (p.getProjectId().equals(mr.getProjectId())) {
+                                projectName = p.getName();
+                                break;
+                            }
                         }
-                    }
 
-                    for (Material m : materialList) {
-                        if (m.getMaterialId().equals(mr.getMaterialId())) {
-                            materialName = m.getName();
-                            break;
+                        for (Material m : materialList) {
+                            if (m.getMaterialId().equals(mr.getMaterialId())) {
+                                materialName = m.getName();
+                                break;
+                            }
                         }
-                    }
 
-                    materialRequestComboBox.getItems().add(
-                            mr.getRequestId() + " - " +
-                                    projectName + " - " +
-                                    materialName + " - Quantity: " +
-                                    mr.getQuantity()
-                    );
+                        materialRequestComboBox.getItems().add(
+                                mr.getRequestId() + " - " +
+                                        projectName + " - " +
+                                        materialName + " - Quantity: " +
+                                        mr.getQuantity()
+                        );
+                    }
+                } catch (EOFException e) {
+
                 }
 
-            } catch (EOFException e) {
+                ois.close();
 
-            } catch (IOException | ClassNotFoundException e) {
+            } catch (Exception e) {
                 Alert a = new Alert(Alert.AlertType.ERROR);
                 a.setContentText("Error loading material requests.");
                 a.showAndWait();
@@ -159,7 +171,6 @@ public class SubmitMaterialQuotationController {
             return;
         }
 
-        // Validate Delivery Date
         LocalDate deliveryDate = deliveryDatePicker.getValue();
 
         if (deliveryDate.isBefore(LocalDate.now())) {
@@ -218,14 +229,18 @@ public class SubmitMaterialQuotationController {
                 FileInputStream fis = new FileInputStream(f);
                 ObjectInputStream ois = new ObjectInputStream(fis);
 
-                while (true) {
-                    Quotation q = (Quotation) ois.readObject();
-                    quotationList.add(q);
+                try {
+                    while (true) {
+                        Quotation q = (Quotation) ois.readObject();
+                        quotationList.add(q);
+                    }
+                } catch (EOFException e) {
+
                 }
 
-            } catch (EOFException e) {
+                ois.close();
 
-            } catch (IOException | ClassNotFoundException e) {
+            } catch (Exception e) {
                 Alert a = new Alert(Alert.AlertType.ERROR);
                 a.setContentText("Error loading existing quotations.");
                 a.showAndWait();
@@ -267,7 +282,7 @@ public class SubmitMaterialQuotationController {
             quotedPriceTextField.clear();
             deliveryDatePicker.setValue(null);
 
-        } catch (IOException e) {
+        } catch (Exception e) {
             Alert a = new Alert(Alert.AlertType.ERROR);
             a.setContentText("Error saving quotation.");
             a.showAndWait();

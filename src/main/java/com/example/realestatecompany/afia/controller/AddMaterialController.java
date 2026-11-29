@@ -51,7 +51,7 @@ public class AddMaterialController {
 
             } catch (EOFException e) {
 
-            } catch (IOException | ClassNotFoundException e) {
+            } catch (Exception e) {
                 Alert a = new Alert(Alert.AlertType.ERROR);
                 a.setContentText("Error loading materials.");
                 a.showAndWait();
@@ -87,7 +87,7 @@ public class AddMaterialController {
                 return;
             }
 
-        } catch (NumberFormatException e) {
+        } catch (Exception e) {
             Alert a = new Alert(Alert.AlertType.ERROR);
             a.setContentText("Please enter valid numeric values.");
             a.showAndWait();
@@ -132,7 +132,7 @@ public class AddMaterialController {
             unitPriceTextField.clear();
             availableQuantityTextField.clear();
 
-        } catch (IOException e) {
+        } catch (Exception e) {
             Alert a = new Alert(Alert.AlertType.ERROR);
             a.setContentText("Error saving material.");
             a.showAndWait();

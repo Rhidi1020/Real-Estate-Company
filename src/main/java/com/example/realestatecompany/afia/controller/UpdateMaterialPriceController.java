@@ -42,7 +42,7 @@ public class UpdateMaterialPriceController {
                     }
                 }
 
-            } catch (IOException | ClassNotFoundException e) {
+            } catch (Exception e) {
                 Alert alert = new Alert(Alert.AlertType.ERROR);
                 alert.setContentText("Error loading materials.");
                 alert.showAndWait();
@@ -94,7 +94,7 @@ public class UpdateMaterialPriceController {
                             for (Material m : materialList) {
                                 oos.writeObject(m);
                             }
-                        } catch (IOException e) {
+                        } catch (Exception e) {
                             material.setUnitPrice(oldPrice);
 
                             Alert alert = new Alert(Alert.AlertType.ERROR);

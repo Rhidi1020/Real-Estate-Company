@@ -7,6 +7,7 @@ import com.example.realestatecompany.afia.model.ProjectIssue;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.scene.control.*;
+
 import java.io.*;
 import java.time.LocalDate;
 import java.util.ArrayList;
@@ -51,8 +52,8 @@ public class RecordIssueController {
                 }
 
             } catch (EOFException e) {
-                // Finished reading projects.
-            } catch (IOException | ClassNotFoundException e) {
+
+            } catch (Exception e) {
                 Alert alert = new Alert(Alert.AlertType.ERROR);
                 alert.setContentText("Unable to load project records.");
                 alert.showAndWait();
@@ -72,8 +73,8 @@ public class RecordIssueController {
                 }
 
             } catch (EOFException e) {
-                // Finished reading issues.
-            } catch (IOException | ClassNotFoundException e) {
+
+            } catch (Exception e) {
                 Alert alert = new Alert(Alert.AlertType.ERROR);
                 alert.setContentText("Unable to load issue records.");
                 alert.showAndWait();
@@ -168,7 +169,7 @@ public class RecordIssueController {
             severityComboBox.setValue(null);
             dateIdentifiedPicker.setValue(null);
 
-        } catch (IOException e) {
+        } catch (Exception e) {
             Alert alert = new Alert(Alert.AlertType.ERROR);
             alert.setContentText("Unable to save the issue.");
             alert.showAndWait();
