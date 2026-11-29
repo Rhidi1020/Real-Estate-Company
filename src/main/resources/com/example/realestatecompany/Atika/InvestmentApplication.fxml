@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="670.0" prefWidth="869.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.realestatecompany.Atika.InvestmentApplicationController">
+    <children>
+        <Text fx:id="transportArrangementTableView" fill="#863838" layoutX="260.0" layoutY="71.0" strokeType="OUTSIDE" strokeWidth="0.0" text="INVESTMENT APPLICATION" wrappingWidth="329.58868408203125">
+            <font>
+                <Font name="System Bold" size="20.0" />
+            </font>
+        </Text>
+        <Text layoutX="88.0" layoutY="131.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Project">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Text>
+        <ComboBox fx:id="ProjectComboBox" layoutX="88.0" layoutY="136.0" prefWidth="150.0" promptText="Select Project" />
+        <Text layoutX="88.0" layoutY="187.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Investment Amount">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Text>
+        <TextField fx:id="InvestmentAmountTextField" layoutX="89.0" layoutY="199.0" />
+        <Text layoutX="88.0" layoutY="249.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Investment Type">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Text>
+        <ComboBox fx:id="InvestmentTypeComboBox" layoutX="88.0" layoutY="254.0" prefWidth="150.0" promptText="Select Type" />
+        <Text layoutX="91.0" layoutY="319.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Notes">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Text>
+        <TextArea fx:id="NotesTextArea" layoutX="138.0" layoutY="294.0" prefHeight="39.0" prefWidth="200.0" />
+        <Button layoutX="138.0" layoutY="348.0" mnemonicParsing="false" onAction="#HandleSubmitApplicationButton" text="Submit Application" />
+        <Text layoutX="91.0" layoutY="413.0" strokeType="OUTSIDE" strokeWidth="0.0" text="My Application">
+            <font>
+                <Font size="14.0" />
+            </font>
+        </Text>
+        <TableView fx:id="InvestmentApplicationTableView" layoutX="84.0" layoutY="433.0" prefHeight="200.0" prefWidth="473.0">
+            <columns>
+                <TableColumn fx:id="ApplicationIDCol" prefWidth="120.80004119873047" text="Application ID" />
+                <TableColumn fx:id="ProjectCol" prefWidth="115.99996948242188" text="Project" />
+                <TableColumn fx:id="AmountCol" prefWidth="108.00006103515625" text="Amount" />
+                <TableColumn fx:id="StatusCol" prefWidth="129.60000610351562" text="Status" />
+            </columns>
+        </TableView>
+    </children>
+</AnchorPane>

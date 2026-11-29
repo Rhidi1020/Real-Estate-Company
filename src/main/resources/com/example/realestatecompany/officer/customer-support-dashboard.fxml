@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="596.0" prefWidth="760.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.realestatecompany.anho.controller.CustomerSupportDashboardController">
+   <children>
+      <Label layoutX="275.0" layoutY="77.0" text="Customer Support Officer Dashboard" />
+      <Button fx:id="registrationButton" layoutX="154.0" layoutY="151.0" mnemonicParsing="false" onAction="#openRegistrationPage" text="Complaint Registration" />
+      <Button fx:id="priorityButton" layoutX="542.0" layoutY="151.0" mnemonicParsing="false" onAction="#openPriorityPage" text="Complaint Priority" />
+      <Button fx:id="escalationButton" layoutX="154.0" layoutY="225.0" mnemonicParsing="false" onAction="#openEscalationPage" text="Complaint Escalation" />
+      <Button fx:id="feedbackButton" layoutX="542.0" layoutY="225.0" mnemonicParsing="false" onAction="#openFeedbackPage" text="Feedback Response" />
+      <Button fx:id="pendingCasesButton" layoutX="154.0" layoutY="298.0" mnemonicParsing="false" onAction="#openPendingCasesPage" text="Pending Cases" />
+      <Button fx:id="reopenCaseButton" layoutX="542.0" layoutY="298.0" mnemonicParsing="false" onAction="#openReopenCasePage" text="Reopen Case" />
+      <Button fx:id="caseClosureButton" layoutX="154.0" layoutY="373.0" mnemonicParsing="false" onAction="#openCaseClosurePage" text="Case Closure" />
+      <Button fx:id="serviceRecordButton" layoutX="542.0" layoutY="373.0" mnemonicParsing="false" onAction="#openServiceRecordPage" text="Service Record Generator" />
+      <Button fx:id="logoutButton" layoutX="380.0" layoutY="467.0" mnemonicParsing="false" onAction="#logout" text="Logout" />
+   </children>
+</AnchorPane>

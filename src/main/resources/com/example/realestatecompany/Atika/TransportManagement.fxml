@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane prefHeight="670.0" prefWidth="870.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.realestatecompany.Atika.TransportManagementController">
+   <children>
+      <Text fill="#863838" layoutX="324.0" layoutY="68.0" strokeType="OUTSIDE" strokeWidth="0.0" text="TRANSPORT MANAGEMENT">
+         <font>
+            <Font name="System Bold" size="20.0" />
+         </font>
+      </Text>
+      <Text layoutX="77.0" layoutY="134.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Vehicle Number">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Text>
+      <Text layoutX="77.0" layoutY="165.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Vehicle Type">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Text>
+      <Text layoutX="77.0" layoutY="195.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Seat Capacity">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Text>
+      <Text layoutX="77.0" layoutY="231.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Driver Name">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Text>
+      <Text layoutX="77.0" layoutY="265.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Driver Phone ">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Text>
+      <Text layoutX="77.0" layoutY="294.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Status">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Text>
+      <TextField fx:id="VehicleNumberTextField" layoutX="191.0" layoutY="117.0" />
+      <TextField fx:id="SeatCapacityTextField" layoutX="190.0" layoutY="177.0" />
+      <TextField fx:id="DriverNameTextField" layoutX="190.0" layoutY="213.0" />
+      <TextField fx:id="DriverPhoneTextField" layoutX="191.0" layoutY="247.0" />
+      <ComboBox fx:id="VehicleStatusComboBox" layoutX="190.0" layoutY="286.0" prefWidth="150.0" />
+      <ComboBox fx:id="VehicleTypeComboBox" layoutX="190.0" layoutY="147.0" prefWidth="150.0" />
+      <Button layoutX="190.0" layoutY="335.0" mnemonicParsing="false" onAction="#HandleAddVehicleButton" text="Add Vehicle" />
+      <TableView fx:id="TransportManagementTableView" layoutX="86.0" layoutY="389.0" prefHeight="187.0" prefWidth="698.0">
+         <columns>
+            <TableColumn fx:id="VehicleIdCol" prefWidth="120.79998397827148" text="Vehicle ID" />
+            <TableColumn fx:id="VehicleNumberCol" prefWidth="113.60002136230469" text="Vehicle Number" />
+            <TableColumn fx:id="VehicleTypeCol" prefWidth="108.0" text="Vehicle Type" />
+            <TableColumn fx:id="SeatCol" prefWidth="108.0" text="Seat" />
+            <TableColumn fx:id="DriverCol" prefWidth="124.79998779296875" text="Driver" />
+            <TableColumn fx:id="StatusCol" prefWidth="124.79998779296875" text="Status" />
+         </columns>
+      </TableView>
+      <Button layoutX="324.0" layoutY="335.0" mnemonicParsing="false" onAction="#HandleChangeStatusButton" text="Change Status" />
+   </children>
+</AnchorPane>
