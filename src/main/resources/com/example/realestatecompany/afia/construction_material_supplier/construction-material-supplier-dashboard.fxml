@@ -1,14 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.AnchorPane?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="CONTROLLER_NAME"
-            prefHeight="400.0" prefWidth="600.0">
 
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.realestatecompany.afia.controller.ConstructionMaterialSupplierDashboardController">
+   <children>
+      <Button layoutX="43.0" layoutY="74.0" mnemonicParsing="false" onAction="#addMaterialButtonOnAction" prefHeight="35.0" prefWidth="218.0" text="Add Material" />
+      <Button layoutX="323.0" layoutY="300.0" mnemonicParsing="false" onAction="#generateDeliveryHistoryReportButtonOnAction" prefHeight="35.0" prefWidth="218.0" text="Generate Delivery History Report" />
+      <Button layoutX="43.0" layoutY="150.0" mnemonicParsing="false" onAction="#updateMaterialPriceButtonOnAction" prefHeight="35.0" prefWidth="218.0" text="Update Material Price" />
+      <Button layoutX="323.0" layoutY="150.0" mnemonicParsing="false" onAction="#recordMaterialReturnButtonOnAction" prefHeight="35.0" prefWidth="218.0" text="Record Material Return" />
+      <Button layoutX="323.0" layoutY="224.0" mnemonicParsing="false" onAction="#issueSupplyInvoiceButtonOnAction" prefHeight="35.0" prefWidth="218.0" text="Issue Supply Invoice" />
+      <Button layoutX="323.0" layoutY="74.0" mnemonicParsing="false" onAction="#recordDeliveryButtonOnAction" prefHeight="35.0" prefWidth="218.0" text="Record Delivery" />
+      <Button layoutX="43.0" layoutY="300.0" mnemonicParsing="false" onAction="#submitMaterialQuotationButtonOnAction" prefHeight="35.0" prefWidth="218.0" text="Submit Material Quotation" />
+      <Button layoutX="43.0" layoutY="224.0" mnemonicParsing="false" onAction="#updateMaterialAvailabilityButtonOnAction" prefHeight="35.0" prefWidth="218.0" text="Update Material Availability" />
+   </children>
 </AnchorPane>
