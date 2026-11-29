@@ -4,14 +4,24 @@ public class ComplaintRegistration {
     private String complaintDetails;
     private String category;
     private int propertyId;
+    private int clientId;
 
-    public ComplaintRegistration(String complaintDetails, String category, int propertyId) {
+    public ComplaintRegistration(String complaintDetails, String category, int propertyId, int clientId) {
         this.complaintDetails = complaintDetails;
         this.category = category;
         this.propertyId = propertyId;
+        this.clientId = clientId;
     }
 
     public ComplaintRegistration() {
+    }
+
+    public int getClientId() {
+        return clientId;
+    }
+
+    public void setClientId(int clientId) {
+        this.clientId = clientId;
     }
 
     public String getComplaintDetails() {
@@ -44,6 +54,7 @@ public class ComplaintRegistration {
                 "complaintDetails='" + complaintDetails + '\'' +
                 ", category='" + category + '\'' +
                 ", propertyId=" + propertyId +
+                ", clientId=" + clientId +
                 '}';
     }
 

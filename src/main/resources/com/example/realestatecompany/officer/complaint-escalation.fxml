@@ -8,7 +8,6 @@
 <?import javafx.scene.control.TextField?>
 <?import javafx.scene.layout.AnchorPane?>
 
-
 <AnchorPane prefHeight="591.0" prefWidth="745.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.realestatecompany.anho.controller.ComplaintEscalationController">
    <children>
       <Label layoutX="313.0" layoutY="53.0" />
@@ -18,13 +17,15 @@
       <Label layoutX="105.0" layoutY="135.0" text="Complaint Details" />
       <TextArea fx:id="complaintDetailsTextArea" layoutX="105.0" layoutY="170.0" prefHeight="200.0" prefWidth="200.0" />
       <Label layoutX="431.0" layoutY="135.0" text="Escalation Reason" />
-      <TextArea fx:id="escalaltionReasonTextArea" layoutX="432.0" layoutY="170.0" prefHeight="200.0" prefWidth="200.0" />
+      <TextArea fx:id="escalationReasonTextArea" layoutX="432.0" layoutY="170.0" prefHeight="200.0" prefWidth="200.0" />
       <Label layoutX="105.0" layoutY="392.0" text="Department" />
-      <Label layoutX="105.0" layoutY="461.0" text="Escalation Date" />
+      <Label layoutX="105.0" layoutY="429.0" text="Escalation Date" />
       <ComboBox fx:id="departmentComboBox" layoutX="286.0" layoutY="395.0" prefWidth="150.0" />
-      <DatePicker fx:id="escalationDatePicker" layoutX="279.0" layoutY="457.0" />
+      <DatePicker fx:id="escalationDatePicker" layoutX="286.0" layoutY="425.0" />
       <Button layoutX="191.0" layoutY="519.0" mnemonicParsing="false" onAction="#escalateComplaintButton" text="Escalate Complaint" />
       <Button layoutX="504.0" layoutY="519.0" mnemonicParsing="false" onAction="#clearButton" text="Clear" />
       <Label layoutX="302.0" layoutY="53.0" text="Complaint Escalation" />
+      <ComboBox fx:id="categoryComboBox" layoutX="286.0" layoutY="452.0" prefWidth="150.0" />
+      <Label layoutX="105.0" layoutY="456.0" text="Category" />
    </children>
 </AnchorPane>

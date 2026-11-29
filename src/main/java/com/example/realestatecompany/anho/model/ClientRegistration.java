@@ -114,6 +114,7 @@ public class ClientRegistration {
     }
 
     public boolean validateInformation(){
+        return false;
 
     }
 }
